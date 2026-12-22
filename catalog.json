@@ -59,6 +59,7 @@
         "Vitthal Aarti Anantbhuja"
       ],
       "composer": "Rama Janardan",
+      "source": "Traditional Marathi Aarti Sangraha (Rama Janardan)",
       "verseCount": 3,
       "wordCount": 33,
       "readMinutes": 1,
@@ -123,6 +124,7 @@
         "Sant Eknath Aarti",
         "Eknathanchi Aarti"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 3,
       "wordCount": 31,
       "readMinutes": 1,
@@ -155,6 +157,7 @@
         "अंबिकेची आरती"
       ],
       "composer": "Keshav",
+      "source": "Traditional Marathi Devi Aarti booklet (Keshav)",
       "verseCount": 6,
       "wordCount": 156,
       "readMinutes": 2,
@@ -227,6 +230,7 @@
         "Krishna Aarti Lyrics",
         "Aarti Kunj Bihari PDF"
       ],
+      "source": "Traditional Hindi Aarti Sangraha",
       "verseCount": 5,
       "wordCount": 148,
       "readMinutes": 2,
@@ -334,6 +338,7 @@
         "Aarti Tukarama Swami Sadgurudhama"
       ],
       "composer": "Rameshwar Bhatt",
+      "source": "Tukaram Gatha (Rameshwar Bhatt)",
       "verseCount": 3,
       "wordCount": 29,
       "readMinutes": 1,
@@ -407,6 +412,7 @@
       ],
       "composer": "P. P. Vasudevanand Saraswati (Tembe Swami)",
       "composerWikidata": "https://www.wikidata.org/wiki/Q7917022",
+      "source": "Datta Sampradaya pad (P. P. Vasudevanand Saraswati / Tembe Swami)",
       "verseCount": 5,
       "wordCount": 76,
       "readMinutes": 1,
@@ -534,6 +540,7 @@
         "Yalagi Aarti Ho Krishna Pahi Ho Sakhi",
         "Krishna Aarti 5 Marathi"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 4,
       "wordCount": 82,
       "readMinutes": 1,
@@ -603,6 +610,7 @@
         "Ambabai Aarti Vishnudas"
       ],
       "composer": "Vishnudas",
+      "source": "Traditional Marathi Devi Aarti booklet (Vishnudas)",
       "verseCount": 7,
       "wordCount": 137,
       "readMinutes": 2,
@@ -678,6 +686,7 @@
       ],
       "composer": "Sant Tukaram",
       "composerWikidata": "https://www.wikidata.org/wiki/Q468361",
+      "source": "Tukaram Gatha (Sant Tukaram)",
       "verseCount": 4,
       "wordCount": 33,
       "readMinutes": 1,
@@ -714,6 +723,7 @@
         "Annapurna Mata Aarti PDF",
         "Annapurna Jayanti Aarti"
       ],
+      "source": "Traditional Hindi Aarti Sangraha",
       "verseCount": 6,
       "wordCount": 85,
       "readMinutes": 1,
@@ -818,6 +828,7 @@
         "देवीचा अभंग"
       ],
       "composer": "Vishnudas",
+      "source": "Traditional Marathi Abhanga (Vishnudas)",
       "verseCount": 1,
       "wordCount": 50,
       "readMinutes": 1,
@@ -860,6 +871,20 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/argala-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/argala-stotram.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "శ్రీ అర్గళా స్తోత్రం",
+          "url": "https://aartibhajan.com/te/stotra/argala-stotram/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-argala-stotram.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಶ್ರೀ ಅರ್ಗಳಾ ಸ್ತೋತ್ರ",
+          "url": "https://aartibhajan.com/kn/stotra/argala-stotram/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-argala-stotram.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -969,6 +994,7 @@
       ],
       "composer": "Samarth Ramdas Swami",
       "composerWikidata": "https://www.wikidata.org/wiki/Q55780",
+      "source": "Traditional Marathi Aarti Sangraha (Samarth Ramdas Swami)",
       "verseCount": 3,
       "wordCount": 48,
       "readMinutes": 1,
@@ -1002,6 +1028,7 @@
       ],
       "composer": "Sant Tukaram",
       "composerWikidata": "https://www.wikidata.org/wiki/Q468361",
+      "source": "Traditional Marathi Aarti Sangraha (Sant Tukaram)",
       "verseCount": 6,
       "wordCount": 110,
       "readMinutes": 1,
@@ -1036,6 +1063,7 @@
         "Maa Baglamukhi Chalisa",
         "बगलामुखी चालीसा पाठ"
       ],
+      "source": "Traditional Hindi Chalisa",
       "verseCount": 42,
       "wordCount": 374,
       "readMinutes": 5,
@@ -1151,6 +1179,7 @@
       ],
       "composer": "Sant Eknath",
       "composerWikidata": "https://www.wikidata.org/wiki/Q2587826",
+      "source": "Traditional Marathi Aarti Sangraha (Sant Eknath)",
       "verseCount": 6,
       "wordCount": 53,
       "readMinutes": 1,
@@ -1193,6 +1222,7 @@
         "Bhairav Aarti PDF"
       ],
       "composer": "Dharanidhar",
+      "source": "Traditional Hindi Aarti (Dharanidhar)",
       "verseCount": 7,
       "wordCount": 100,
       "readMinutes": 1,
@@ -1229,6 +1259,7 @@
         "Jai Jai Shri Kali Ke Lala"
       ],
       "composer": "Sundardas",
+      "source": "Traditional Hindi Chalisa (Sundardas)",
       "verseCount": 38,
       "wordCount": 383,
       "readMinutes": 5,
@@ -1269,6 +1300,7 @@
       "composer": "Adi Shankaracharya",
       "composerWikidata": "https://www.wikidata.org/wiki/Q180967",
       "source": "Traditional Advaita stotra (Adi Shankaracharya)",
+      "wikidata": "https://www.wikidata.org/wiki/Q2900646",
       "verseCount": 34,
       "wordCount": 380,
       "readMinutes": 5,
@@ -1276,6 +1308,20 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/bhaja-govindam/",
       "pdfUrl": "https://aartibhajan.com/pdf/bhaja-govindam.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "భజ గోవిందం",
+          "url": "https://aartibhajan.com/te/stotra/bhaja-govindam/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-bhaja-govindam.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಭಜ ಗೋವಿಂದಂ",
+          "url": "https://aartibhajan.com/kn/stotra/bhaja-govindam/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-bhaja-govindam.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -1343,6 +1389,7 @@
         "तुकाराम अभंग",
         "विठ्ठलाचे अभंग"
       ],
+      "source": "Traditional Marathi Bhupali & Varkari abhang tradition",
       "verseCount": 54,
       "wordCount": 580,
       "readMinutes": 8,
@@ -1372,6 +1419,7 @@
         "Bhuvan Sundarachi Aarti",
         "Aarti Bhuvan Sundarachi Indirawara Mukundachi"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 6,
       "wordCount": 144,
       "readMinutes": 2,
@@ -1419,6 +1467,20 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/bilvashtakam/",
       "pdfUrl": "https://aartibhajan.com/pdf/bilvashtakam.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "బిల్వాష్టకం",
+          "url": "https://aartibhajan.com/te/stotra/bilvashtakam/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-bilvashtakam.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಬಿಲ್ವಾಷ್ಟಕ",
+          "url": "https://aartibhajan.com/kn/stotra/bilvashtakam/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-bilvashtakam.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -1453,6 +1515,7 @@
         "Brihaspati Dev Aarti PDF"
       ],
       "composer": "Jethanand",
+      "source": "Traditional Hindi Aarti (Jethanand)",
       "verseCount": 7,
       "wordCount": 98,
       "readMinutes": 1,
@@ -1490,6 +1553,7 @@
         "Budh Dev Vrat Katha",
         "Budhvar Vrat Katha PDF"
       ],
+      "source": "Traditional Hindi Vrat Katha",
       "verseCount": 0,
       "wordCount": 428,
       "readMinutes": 6,
@@ -1529,6 +1593,7 @@
         "Chandrashekhar Ashtakam in Sanskrit"
       ],
       "composer": "Rishi Markandeya (Padma Purana, Shiva Rahasya)",
+      "source": "Padma Purana, Shiva Rahasya (attributed to Rishi Markandeya)",
       "verseCount": 10,
       "wordCount": 121,
       "readMinutes": 2,
@@ -1566,6 +1631,8 @@
       ],
       "composer": "Adi Shankaracharya",
       "composerWikidata": "https://www.wikidata.org/wiki/Q180967",
+      "source": "Traditional Sanskrit stotra (Adi Shankaracharya)",
+      "wikidata": "https://www.wikidata.org/wiki/Q5210090",
       "verseCount": 16,
       "wordCount": 212,
       "readMinutes": 3,
@@ -1634,6 +1701,7 @@
         "Vedantasammaticha Kavyasindhu"
       ],
       "composer": "Kalyan Swami",
+      "source": "Traditional Marathi Aarti Sangraha (Kalyan Swami)",
       "verseCount": 4,
       "wordCount": 64,
       "readMinutes": 1,
@@ -1667,6 +1735,7 @@
         "Vitthal Aarti Dashavatar",
         "विष्णूच्या दहा अवतारांची आरती"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 8,
       "wordCount": 157,
       "readMinutes": 2,
@@ -1849,6 +1918,7 @@
         "ॐ श्रीदत्ताय नमः",
         "Om Shri Dattaya Namah"
       ],
+      "source": "Traditional Sanskrit Ashtottara Shatanamavali",
       "verseCount": 109,
       "wordCount": 330,
       "readMinutes": 4,
@@ -1999,6 +2069,7 @@
         "Dev Uthani Gyaras Katha",
         "देव उठनी ग्यारस"
       ],
+      "source": "Traditional Ekadashi Vrat Katha (Hindi)",
       "verseCount": 0,
       "wordCount": 575,
       "readMinutes": 8,
@@ -2036,6 +2107,7 @@
         "Durga Ashtottara Namavali",
         "Om Durgayai Namah"
       ],
+      "source": "Traditional Sanskrit Ashtottara Shatanamavali",
       "verseCount": 109,
       "wordCount": 327,
       "readMinutes": 4,
@@ -2119,6 +2191,20 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/devi-kavach/",
       "pdfUrl": "https://aartibhajan.com/pdf/devi-kavach.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "శ్రీ దేవీ కవచం",
+          "url": "https://aartibhajan.com/te/stotra/devi-kavach/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-devi-kavach.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಶ್ರೀ ದೇವೀ ಕವಚ",
+          "url": "https://aartibhajan.com/kn/stotra/devi-kavach/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-devi-kavach.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -2182,6 +2268,7 @@
         "Har Har Gange Namo Namo",
         "Ganga Stuti"
       ],
+      "source": "Ganga Stotram tradition (Adi Shankaracharya)",
       "verseCount": 5,
       "wordCount": 40,
       "readMinutes": 1,
@@ -2252,6 +2339,7 @@
         "Sadguru Pradakshina"
       ],
       "composer": "Shrirangatmaj Vitthal",
+      "source": "Traditional Marathi Aarti Sangraha (Shrirangatmaj Vitthal)",
       "verseCount": 6,
       "wordCount": 62,
       "readMinutes": 1,
@@ -2284,6 +2372,7 @@
       ],
       "composer": "Sant Janabai",
       "composerWikidata": "https://www.wikidata.org/wiki/Q4215741",
+      "source": "Janabai Gatha (Sant Janabai)",
       "verseCount": 5,
       "wordCount": 35,
       "readMinutes": 1,
@@ -2318,6 +2407,7 @@
         "जय देव पंढरीराया",
         "Dhoop Deep Aarti"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 3,
       "wordCount": 45,
       "readMinutes": 1,
@@ -2354,6 +2444,7 @@
       ],
       "composer": "P. P. Vasudevanand Saraswati (Tembe Swami)",
       "composerWikidata": "https://www.wikidata.org/wiki/Q7917022",
+      "source": "Datta Sampradaya aarti (P. P. Vasudevanand Saraswati / Tembe Swami)",
       "verseCount": 5,
       "wordCount": 59,
       "readMinutes": 1,
@@ -2388,6 +2479,7 @@
         "Dhup Dip Aarti"
       ],
       "composer": "Vishnudas",
+      "source": "Traditional Marathi Aarti Sangraha (Vishnudas)",
       "verseCount": 3,
       "wordCount": 48,
       "readMinutes": 1,
@@ -2506,6 +2598,20 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/durga-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/durga-chalisa.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "శ్రీ దుర్గా చాలీసా",
+          "url": "https://aartibhajan.com/te/chalisa/durga-chalisa/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-durga-chalisa.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಶ್ರೀ ದುರ್ಗಾ ಚಾಲೀಸಾ",
+          "url": "https://aartibhajan.com/kn/chalisa/durga-chalisa/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-durga-chalisa.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -2577,6 +2683,20 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/durga-saptashloki/",
       "pdfUrl": "https://aartibhajan.com/pdf/durga-saptashloki.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "దుర్గా సప్తశ్లోకి",
+          "url": "https://aartibhajan.com/te/stotra/durga-saptashloki/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-durga-saptashloki.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ದುರ್ಗಾ ಸಪ್ತಶ್ಲೋಕೀ",
+          "url": "https://aartibhajan.com/kn/stotra/durga-saptashloki/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-durga-saptashloki.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -2719,6 +2839,7 @@
         "Gyaras Ki Aarti",
         "Ekadashi Vrat Aarti"
       ],
+      "source": "Traditional Hindi Aarti Sangraha",
       "verseCount": 15,
       "wordCount": 216,
       "readMinutes": 3,
@@ -2792,6 +2913,7 @@
         "Gajanan Maharaj Sandhyakal Aarti"
       ],
       "composer": "Das Ganu",
+      "source": "Shri Gajanan Maharaj Sansthan, Shegaon (Das Ganu)",
       "verseCount": 5,
       "wordCount": 94,
       "readMinutes": 1,
@@ -2829,6 +2951,7 @@
         "Om Namo Bhagavate Tasmai"
       ],
       "source": "Shrimad Bhagavata Purana, Skandha 8, Adhyaya 3, verses 1 to 33, with the phalashruti from Adhyaya 4, verse 25",
+      "wikidata": "https://www.wikidata.org/wiki/Q17053234",
       "verseCount": 34,
       "wordCount": 352,
       "readMinutes": 5,
@@ -2862,6 +2985,7 @@
         "Gananam Tva Ganapatim Havamahe Lyrics"
       ],
       "composer": "Rishi Gritsamada",
+      "source": "Rigveda 2.23.1 (Rishi Gritsamada)",
       "verseCount": 1,
       "wordCount": 15,
       "readMinutes": 1,
@@ -2900,6 +3024,7 @@
         "ॐ गजाननाय नमः",
         "Om Gajananaya Namah"
       ],
+      "source": "Traditional Sanskrit Ashtottara Shatanamavali",
       "verseCount": 109,
       "wordCount": 330,
       "readMinutes": 4,
@@ -2937,6 +3062,7 @@
         "गणेश चालीसा लिखित"
       ],
       "source": "Traditional Hindi chalisa",
+      "wikidata": "https://www.wikidata.org/wiki/Q5520824",
       "verseCount": 40,
       "wordCount": 400,
       "readMinutes": 5,
@@ -2978,6 +3104,7 @@
       ],
       "composer": "Adi Shankaracharya",
       "composerWikidata": "https://www.wikidata.org/wiki/Q180967",
+      "source": "Traditional Sanskrit stotra (Adi Shankaracharya)",
       "verseCount": 6,
       "wordCount": 66,
       "readMinutes": 1,
@@ -3047,6 +3174,7 @@
         "Ganga Aarti Lyrics",
         "Ganga Dussehra Aarti"
       ],
+      "source": "Traditional Hindi Aarti Sangraha",
       "verseCount": 5,
       "wordCount": 72,
       "readMinutes": 1,
@@ -3085,6 +3213,7 @@
         "Ganga Dussehra Chalisa"
       ],
       "composer": "Sundardas",
+      "source": "Traditional Hindi Chalisa (Sundardas)",
       "verseCount": 43,
       "wordCount": 436,
       "readMinutes": 6,
@@ -3117,6 +3246,7 @@
         "Jai Devi Gangabai",
         "Mate Darshanmatre"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 5,
       "wordCount": 98,
       "readMinutes": 1,
@@ -3163,6 +3293,20 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/ganpati-atharvashirsha/",
       "pdfUrl": "https://aartibhajan.com/pdf/ganpati-atharvashirsha.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "శ్రీ గణపతి అథర్వశీర్షం",
+          "url": "https://aartibhajan.com/te/stotra/ganpati-atharvashirsha/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-ganpati-atharvashirsha.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಶ್ರೀ ಗಣಪತಿ ಅಥರ್ವಶೀರ್ಷ",
+          "url": "https://aartibhajan.com/kn/stotra/ganpati-atharvashirsha/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-ganpati-atharvashirsha.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -3186,6 +3330,7 @@
         "Gayatri Mata Aarti Lyrics",
         "Aarti Gayatri Mata Ki"
       ],
+      "source": "Traditional Hindi Aarti Sangraha",
       "verseCount": 11,
       "wordCount": 160,
       "readMinutes": 2,
@@ -3219,6 +3364,7 @@
         "Hreem Shreem Kleem Medha Prabha",
         "भूर्भुवः स्वः ॐ युत जननी"
       ],
+      "source": "Shantikunj Gayatri Parivar tradition",
       "verseCount": 43,
       "wordCount": 425,
       "readMinutes": 6,
@@ -3255,6 +3401,20 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/gayatri-mantra/",
       "pdfUrl": "https://aartibhajan.com/pdf/gayatri-mantra.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "గాయత్రీ మంత్రం",
+          "url": "https://aartibhajan.com/te/mantra/gayatri-mantra/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-gayatri-mantra.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಗಾಯತ್ರೀ ಮಂತ್ರ",
+          "url": "https://aartibhajan.com/kn/mantra/gayatri-mantra/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-gayatri-mantra.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -3379,6 +3539,7 @@
         "Jai Devi Jai Bhagavadgite",
         "Bhagavad Gita Aarti Marathi"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 4,
       "wordCount": 63,
       "readMinutes": 1,
@@ -3419,6 +3580,7 @@
       ],
       "composer": "Adi Shankaracharya",
       "composerWikidata": "https://www.wikidata.org/wiki/Q180967",
+      "source": "Traditional Sanskrit stotra (Adi Shankaracharya)",
       "verseCount": 9,
       "wordCount": 173,
       "readMinutes": 2,
@@ -3493,6 +3655,7 @@
         "Guru Stotra",
         "गुरुर्ब्रह्मा गुरुर्विष्णुः स्तोत्र"
       ],
+      "source": "Skanda Purana (Guru Gita tradition)",
       "verseCount": 15,
       "wordCount": 133,
       "readMinutes": 2,
@@ -3643,6 +3806,7 @@
         "Guruvar Ki Katha",
         "Brihaspativar Vrat Katha in Hindi"
       ],
+      "source": "Traditional Hindi Vrat Katha",
       "verseCount": 0,
       "wordCount": 619,
       "readMinutes": 8,
@@ -3680,6 +3844,7 @@
         "ॐ आञ्जनेयाय नमः",
         "Om Anjaneyaya Namah"
       ],
+      "source": "Traditional Sanskrit Ashtottara Shatanamavali",
       "verseCount": 110,
       "wordCount": 337,
       "readMinutes": 4,
@@ -3829,6 +3994,7 @@
       ],
       "composer": "Sant Eknath",
       "composerWikidata": "https://www.wikidata.org/wiki/Q2587826",
+      "source": "Traditional Marathi Aarti Sangraha (Sant Eknath)",
       "verseCount": 4,
       "wordCount": 46,
       "readMinutes": 1,
@@ -3987,6 +4153,7 @@
         "Navratri Aarti",
         "Jai Ambe Gauri PDF"
       ],
+      "source": "Traditional Hindi Aarti Sangraha",
       "verseCount": 13,
       "wordCount": 164,
       "readMinutes": 2,
@@ -4022,6 +4189,7 @@
         "Shri Mangesh Aarti Marathi"
       ],
       "composer": "Anantsut",
+      "source": "Traditional Marathi Aarti Sangraha (Anantsut)",
       "verseCount": 4,
       "wordCount": 67,
       "readMinutes": 1,
@@ -4054,6 +4222,7 @@
         "Vakratunda Aarti Marathi"
       ],
       "composer": "Mukteshwar",
+      "source": "Traditional Marathi Aarti Sangraha (Mukteshwar)",
       "verseCount": 4,
       "wordCount": 60,
       "readMinutes": 1,
@@ -4084,6 +4253,7 @@
         "परशुरामाचे आई",
         "Renuka Aai Aarti"
       ],
+      "source": "Traditional Marathi Devi Aarti booklet",
       "verseCount": 3,
       "wordCount": 35,
       "readMinutes": 1,
@@ -4114,6 +4284,7 @@
         "Ganpati Aarti Hindi",
         "Jai Ganesh Deva Lyrics"
       ],
+      "source": "Traditional Hindi Aarti Sangraha",
       "verseCount": 6,
       "wordCount": 76,
       "readMinutes": 1,
@@ -4146,6 +4317,7 @@
         "Mahishasuramardini Aarti Marathi"
       ],
       "composer": "Gosavinandan",
+      "source": "Traditional Marathi Devi Aarti booklet (Gosavinandan)",
       "verseCount": 5,
       "wordCount": 52,
       "readMinutes": 1,
@@ -4175,6 +4347,7 @@
         "निरांजन करीतसे मी पाव तु मला"
       ],
       "composer": "Dhundiraj",
+      "source": "Traditional Marathi Devi Aarti booklet (Dhundiraj)",
       "verseCount": 4,
       "wordCount": 44,
       "readMinutes": 1,
@@ -4207,6 +4380,7 @@
         "अनुपम स्वरूपाची तुझी"
       ],
       "composer": "Vishnudas",
+      "source": "Traditional Marathi Devi Aarti booklet (Vishnudas)",
       "verseCount": 5,
       "wordCount": 146,
       "readMinutes": 2,
@@ -4239,6 +4413,7 @@
         "महालक्ष्मीची आरती विष्णुदास"
       ],
       "composer": "Vishnudas",
+      "source": "Traditional Marathi Devi Aarti booklet (Vishnudas)",
       "verseCount": 5,
       "wordCount": 163,
       "readMinutes": 2,
@@ -4270,6 +4445,7 @@
         "Mahur Renuka Devi Aarti"
       ],
       "composer": "Hari",
+      "source": "Traditional Marathi Devi Aarti booklet (Hari)",
       "verseCount": 5,
       "wordCount": 82,
       "readMinutes": 1,
@@ -4304,6 +4480,7 @@
         "Trimbakeshwar Aarti Marathi"
       ],
       "composer": "Gosavinandan",
+      "source": "Traditional Marathi Aarti Sangraha (Gosavinandan)",
       "verseCount": 5,
       "wordCount": 135,
       "readMinutes": 2,
@@ -4336,6 +4513,7 @@
         "Ratnanchi Kundale",
         "Ratnanchi Kundalen Mala Suviraje"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 3,
       "wordCount": 50,
       "readMinutes": 1,
@@ -4369,6 +4547,7 @@
         "जया एकादशी 2027",
         "Jaya Ekadashi 2027"
       ],
+      "source": "Traditional Ekadashi Vrat Katha (Hindi)",
       "verseCount": 0,
       "wordCount": 642,
       "readMinutes": 9,
@@ -4402,6 +4581,7 @@
       ],
       "composer": "Samarth Ramdas",
       "composerWikidata": "https://www.wikidata.org/wiki/Q55780",
+      "source": "Traditional Marathi Aarti Sangraha (Samarth Ramdas)",
       "verseCount": 4,
       "wordCount": 42,
       "readMinutes": 1,
@@ -4444,6 +4624,7 @@
         "वारकरी भजनी मालिका",
         "विठ्ठलाचे अभंग"
       ],
+      "source": "Varkari Kakad Aarti tradition",
       "verseCount": 55,
       "wordCount": 597,
       "readMinutes": 8,
@@ -4537,6 +4718,7 @@
         "कालरात्रि चालीसा",
         "Diwali Kali Puja Chalisa"
       ],
+      "source": "Traditional Hindi Chalisa",
       "verseCount": 42,
       "wordCount": 400,
       "readMinutes": 5,
@@ -4568,6 +4750,7 @@
         "आरती ओवाळू तुज कालीके"
       ],
       "composer": "Hari, son of Krishna",
+      "source": "Traditional Marathi Devi Aarti booklet (Hari, son of Krishna)",
       "verseCount": 4,
       "wordCount": 47,
       "readMinutes": 1,
@@ -4656,6 +4839,7 @@
       ],
       "composer": "Sant Tukaram",
       "composerWikidata": "https://www.wikidata.org/wiki/Q468361",
+      "source": "Tukaram Gatha (Sant Tukaram)",
       "verseCount": 4,
       "wordCount": 25,
       "readMinutes": 1,
@@ -4686,6 +4870,7 @@
         "Karpur Aarti",
         "कापराची आरती"
       ],
+      "source": "Traditional Marathi Kapur Aarti",
       "verseCount": 4,
       "wordCount": 46,
       "readMinutes": 1,
@@ -4718,6 +4903,7 @@
         "Gajnaravesha Aarti"
       ],
       "composer": "Gosavinandan",
+      "source": "Traditional Marathi Aarti Sangraha (Gosavinandan)",
       "verseCount": 4,
       "wordCount": 68,
       "readMinutes": 1,
@@ -4777,6 +4963,7 @@
         "भवा भवानीसह तूज वंदीं",
         "Karpur Gaura Karunavatara"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 1,
       "wordCount": 11,
       "readMinutes": 1,
@@ -4916,6 +5103,7 @@
         "Kay Karu Ge Maay Aata Kavana Ovalu",
         "Jikade Pahe Tikade Rajaram Krupalu"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 4,
       "wordCount": 42,
       "readMinutes": 1,
@@ -4949,6 +5137,7 @@
       ],
       "composer": "Sant Eknath",
       "composerWikidata": "https://www.wikidata.org/wiki/Q2587826",
+      "source": "Eknath Gatha (Sant Eknath)",
       "verseCount": 6,
       "wordCount": 52,
       "readMinutes": 1,
@@ -5058,6 +5247,7 @@
         "Khatu Shyam Chalisa PDF",
         "Barbarik Chalisa"
       ],
+      "source": "Traditional Hindi Chalisa",
       "verseCount": 42,
       "wordCount": 384,
       "readMinutes": 5,
@@ -5124,6 +5314,7 @@
         "देवीची क्षमा प्रार्थना"
       ],
       "composer": "Hari",
+      "source": "Traditional Marathi Devi Aarti booklet (Hari)",
       "verseCount": 5,
       "wordCount": 49,
       "readMinutes": 1,
@@ -5240,6 +5431,7 @@
         "Om Prakrityai Namah",
         "Laxmi 108 Names"
       ],
+      "source": "Traditional Sanskrit Ashtottara Shatanamavali",
       "verseCount": 109,
       "wordCount": 327,
       "readMinutes": 4,
@@ -5277,6 +5469,7 @@
         "Jai Devi Jai Devi Shri Lakshmi Mate",
         "Jay Devi Jay Devi Lakshmi Mata"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 6,
       "wordCount": 57,
       "readMinutes": 1,
@@ -5531,6 +5724,7 @@
         "गोंधळ गीत रेणुका",
         "Devichi Gani Marathi"
       ],
+      "source": "Traditional Marathi Devi Aarti booklet",
       "verseCount": 6,
       "wordCount": 122,
       "readMinutes": 2,
@@ -5566,6 +5760,7 @@
       ],
       "composer": "Sant Eknath",
       "composerWikidata": "https://www.wikidata.org/wiki/Q2587826",
+      "source": "Eknath Gatha (Sant Eknath)",
       "verseCount": 6,
       "wordCount": 47,
       "readMinutes": 1,
@@ -5641,6 +5836,7 @@
         "Mahakal Stotra in Sanskrit",
         "Mahakal Stotram PDF"
       ],
+      "source": "Traditional Sanskrit Shaiva stotra",
       "verseCount": 17,
       "wordCount": 164,
       "readMinutes": 2,
@@ -5794,6 +5990,20 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/mahamrityunjaya-mantra/",
       "pdfUrl": "https://aartibhajan.com/pdf/mahamrityunjaya-mantra.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "మహామృత్యుంజయ మంత్రం",
+          "url": "https://aartibhajan.com/te/mantra/mahamrityunjaya-mantra/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-mahamrityunjaya-mantra.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಮಹಾಮೃತ್ಯುಂಜಯ ಮಂತ್ರ",
+          "url": "https://aartibhajan.com/kn/mantra/mahamrityunjaya-mantra/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-mahamrityunjaya-mantra.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -5825,6 +6035,7 @@
         "Mahashivratri 2027",
         "मासिक शिवरात्रि व्रत कथा"
       ],
+      "source": "Traditional Hindi Vrat Katha",
       "verseCount": 0,
       "wordCount": 773,
       "readMinutes": 10,
@@ -5870,6 +6081,20 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/mahishasura-mardini-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/mahishasura-mardini-stotram.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "మహిషాసురమర్దినీ స్తోత్రం",
+          "url": "https://aartibhajan.com/te/stotra/mahishasura-mardini-stotram/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-mahishasura-mardini-stotram.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಮಹಿಷಾಸುರಮರ್ದಿನೀ ಸ್ತೋತ್ರ",
+          "url": "https://aartibhajan.com/kn/stotra/mahishasura-mardini-stotram/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-mahishasura-mardini-stotram.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -5895,6 +6120,7 @@
         "Mahurgad Renuka Jogwa"
       ],
       "composer": "Vishnudas",
+      "source": "Traditional Marathi Devi Aarti booklet (Vishnudas)",
       "verseCount": 8,
       "wordCount": 141,
       "readMinutes": 2,
@@ -5928,6 +6154,7 @@
       ],
       "composer": "Sant Eknath",
       "composerWikidata": "https://www.wikidata.org/wiki/Q2587826",
+      "source": "Eknath Gatha (Sant Eknath)",
       "verseCount": 5,
       "wordCount": 32,
       "readMinutes": 1,
@@ -6076,6 +6303,7 @@
         "Mangalvar Vrat Katha in Hindi",
         "Mangalwar Ki Katha"
       ],
+      "source": "Traditional Hindi Vrat Katha",
       "verseCount": 0,
       "wordCount": 394,
       "readMinutes": 5,
@@ -6107,6 +6335,7 @@
         "Manache Shlok Aarti",
         "Jai Dev Jai Manobodha"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 3,
       "wordCount": 49,
       "readMinutes": 1,
@@ -6258,6 +6487,7 @@
         "देवीची प्रार्थना",
         "Devi Prarthana Marathi"
       ],
+      "source": "Traditional Marathi Devi Aarti booklet",
       "verseCount": 3,
       "wordCount": 47,
       "readMinutes": 1,
@@ -6292,6 +6522,7 @@
       ],
       "composer": "Sant Dnyaneshwar",
       "composerWikidata": "https://www.wikidata.org/wiki/Q1033695",
+      "source": "Dnyaneshwar Gatha (Sant Dnyaneshwar)",
       "verseCount": 3,
       "wordCount": 25,
       "readMinutes": 1,
@@ -6326,6 +6557,7 @@
         "मोक्षदा एकादशी 2026",
         "Mokshada Ekadashi 2026"
       ],
+      "source": "Traditional Ekadashi Vrat Katha (Hindi)",
       "verseCount": 0,
       "wordCount": 590,
       "readMinutes": 8,
@@ -6357,6 +6589,7 @@
         "जय देव विठाबाई",
         "Prasad Aarti Marathi"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 3,
       "wordCount": 55,
       "readMinutes": 1,
@@ -6390,6 +6623,7 @@
         "Jai Jayaji Bhaktaraya"
       ],
       "composer": "Parisa Bhagwat",
+      "source": "Traditional Marathi Aarti Sangraha (Parisa Bhagwat)",
       "verseCount": 5,
       "wordCount": 47,
       "readMinutes": 1,
@@ -6422,6 +6656,7 @@
         "Ganpati Aarti Nana Parimal"
       ],
       "composer": "Gosavinandan",
+      "source": "Traditional Marathi Aarti Sangraha (Gosavinandan)",
       "verseCount": 4,
       "wordCount": 73,
       "readMinutes": 1,
@@ -6461,6 +6696,7 @@
       ],
       "composer": "Adi Shankaracharya",
       "composerWikidata": "https://www.wikidata.org/wiki/Q180967",
+      "source": "Traditional Sanskrit stotra (Adi Shankaracharya)",
       "verseCount": 18,
       "wordCount": 182,
       "readMinutes": 2,
@@ -6584,6 +6820,20 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/navagraha-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/navagraha-stotram.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "నవగ్రహ స్తోత్రం",
+          "url": "https://aartibhajan.com/te/stotra/navagraha-stotram/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-navagraha-stotram.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ನವಗ್ರಹ ಸ್ತೋತ್ರ",
+          "url": "https://aartibhajan.com/kn/stotra/navagraha-stotram/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-navagraha-stotram.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -6612,6 +6862,7 @@
       ],
       "composer": "Sant Eknath",
       "composerWikidata": "https://www.wikidata.org/wiki/Q2587826",
+      "source": "Eknath Gatha (Sant Eknath)",
       "verseCount": 4,
       "wordCount": 40,
       "readMinutes": 1,
@@ -6647,6 +6898,7 @@
         "Ramchandrachi Aarti"
       ],
       "composer": "Madhavdas",
+      "source": "Traditional Marathi Aarti Sangraha (Madhavdas)",
       "verseCount": 7,
       "wordCount": 105,
       "readMinutes": 1,
@@ -6682,6 +6934,7 @@
         "Deep Amavasya Aarti"
       ],
       "composer": "Shivram",
+      "source": "Traditional Marathi Aarti Sangraha (Shivram)",
       "verseCount": 3,
       "wordCount": 45,
       "readMinutes": 1,
@@ -6714,6 +6967,7 @@
         "श्री ललिता आरती"
       ],
       "composer": "Raghusut",
+      "source": "Traditional Marathi Devi Aarti booklet (Raghusut)",
       "verseCount": 6,
       "wordCount": 72,
       "readMinutes": 1,
@@ -6747,6 +7001,7 @@
         "निरोप घेतो आता आम्हा आज्ञा असावी",
         "Visarjan Aarti Marathi"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 9,
       "wordCount": 124,
       "readMinutes": 2,
@@ -6786,6 +7041,7 @@
       "composer": "Adi Shankaracharya",
       "composerWikidata": "https://www.wikidata.org/wiki/Q180967",
       "source": "Traditional Advaita stotra (Adi Shankaracharya)",
+      "wikidata": "https://www.wikidata.org/wiki/Q2869521",
       "verseCount": 6,
       "wordCount": 118,
       "readMinutes": 2,
@@ -6916,6 +7172,7 @@
         "Laxmi Ji Ki Aarti",
         "Laxmi Aarti Lyrics in Hindi"
       ],
+      "source": "Traditional Hindi Aarti Sangraha",
       "verseCount": 8,
       "wordCount": 143,
       "readMinutes": 2,
@@ -6946,6 +7203,7 @@
         "Om Jai Shiv Omkara Lyrics",
         "Shankar Aarti"
       ],
+      "source": "Traditional Hindi Aarti Sangraha",
       "verseCount": 12,
       "wordCount": 136,
       "readMinutes": 2,
@@ -7016,6 +7274,7 @@
         "Swami Samarth Ovala Aarti",
         "स्वामी समर्थांची आरती ओवाळा ओवाळा"
       ],
+      "source": "Shri Swami Samarth tradition (Marathi)",
       "verseCount": 4,
       "wordCount": 66,
       "readMinutes": 1,
@@ -7078,6 +7337,7 @@
         "Ovalu Aarti Bhavani Lyrics"
       ],
       "composer": "Das Jageshwar",
+      "source": "Marathi devotional composition (Das Jageshwar)",
       "verseCount": 5,
       "wordCount": 100,
       "readMinutes": 1,
@@ -7114,6 +7374,7 @@
       ],
       "composer": "Sant Tukaram",
       "composerWikidata": "https://www.wikidata.org/wiki/Q468361",
+      "source": "Tukaram Gatha (Sant Tukaram)",
       "verseCount": 6,
       "wordCount": 60,
       "readMinutes": 1,
@@ -7145,6 +7406,7 @@
         "Jai Dev Jai Dev Jai Sukhkar Murti",
         "Panchayatan Aarti Marathi"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 6,
       "wordCount": 94,
       "readMinutes": 1,
@@ -7188,6 +7450,20 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/pandurangashtakam/",
       "pdfUrl": "https://aartibhajan.com/pdf/pandurangashtakam.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "పాండురంగాష్టకం",
+          "url": "https://aartibhajan.com/te/stotra/pandurangashtakam/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-pandurangashtakam.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಪಾಂಡುರಂಗಾಷ್ಟಕ",
+          "url": "https://aartibhajan.com/kn/stotra/pandurangashtakam/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-pandurangashtakam.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -7215,6 +7491,7 @@
         "Jamadagni Kulbhushan"
       ],
       "composer": "Chintamani",
+      "source": "Traditional Marathi Aarti Sangraha (Chintamani)",
       "verseCount": 5,
       "wordCount": 88,
       "readMinutes": 1,
@@ -7323,6 +7600,7 @@
         "Sadguru Aarti 2"
       ],
       "composer": "Nivrutti",
+      "source": "Traditional Marathi Aarti Sangraha (Nivrutti)",
       "verseCount": 6,
       "wordCount": 116,
       "readMinutes": 2,
@@ -7353,6 +7631,7 @@
         "Tuljapur Jogwa",
         "Jogwa Marathi Lyrics"
       ],
+      "source": "Traditional Marathi Devi Aarti booklet",
       "verseCount": 6,
       "wordCount": 67,
       "readMinutes": 1,
@@ -7389,6 +7668,7 @@
         "Ravi Pradosh Vrat Katha",
         "त्रयोदशी व्रत कथा"
       ],
+      "source": "Traditional Hindi Vrat Katha",
       "verseCount": 0,
       "wordCount": 447,
       "readMinutes": 6,
@@ -7423,6 +7703,7 @@
         "Ganpati Shloka"
       ],
       "composer": "Gosavisut Vasudev",
+      "source": "Traditional Marathi Aarti Sangraha (Gosavisut Vasudev)",
       "verseCount": 2,
       "wordCount": 55,
       "readMinutes": 1,
@@ -7461,6 +7742,7 @@
         "Purusha Suktam PDF"
       ],
       "source": "ऋग्वेद, मण्डल १०, सूक्त ९०",
+      "wikidata": "https://www.wikidata.org/wiki/Q2600184",
       "verseCount": 16,
       "wordCount": 147,
       "readMinutes": 2,
@@ -7498,6 +7780,7 @@
         "पुत्रदा एकादशी 2027",
         "Putrada Ekadashi 2027"
       ],
+      "source": "Traditional Ekadashi Vrat Katha (Hindi)",
       "verseCount": 0,
       "wordCount": 506,
       "readMinutes": 7,
@@ -7532,6 +7815,7 @@
         "Radha Chalisa PDF",
         "राधा चालीसा pdf"
       ],
+      "source": "Traditional Hindi Chalisa",
       "verseCount": 43,
       "wordCount": 404,
       "readMinutes": 5,
@@ -7594,6 +7878,7 @@
       ],
       "composer": "Sant Tukaram",
       "composerWikidata": "https://www.wikidata.org/wiki/Q468361",
+      "source": "Tukaram Gatha (Sant Tukaram)",
       "verseCount": 5,
       "wordCount": 38,
       "readMinutes": 1,
@@ -7676,6 +7961,20 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/ram-raksha-stotra/",
       "pdfUrl": "https://aartibhajan.com/pdf/ram-raksha-stotra.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "శ్రీ రామరక్షా స్తోత్రం",
+          "url": "https://aartibhajan.com/te/stotra/ram-raksha-stotra/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-ram-raksha-stotra.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಶ್ರೀ ರಾಮರಕ್ಷಾ ಸ್ತೋತ್ರ",
+          "url": "https://aartibhajan.com/kn/stotra/ram-raksha-stotra/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-ram-raksha-stotra.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -7701,6 +8000,7 @@
         "Ramdasanchi Aarti",
         "Samarth Ramdas Swami Aarti Marathi"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 4,
       "wordCount": 40,
       "readMinutes": 1,
@@ -7736,6 +8036,7 @@
         "Itvar Vrat Katha",
         "Ravivar Vrat Katha in Hindi"
       ],
+      "source": "Traditional Hindi Vrat Katha",
       "verseCount": 0,
       "wordCount": 494,
       "readMinutes": 7,
@@ -7803,6 +8104,7 @@
         "देवीचे अष्टक"
       ],
       "composer": "Gosavinandan",
+      "source": "Traditional Marathi Devi stotra (Gosavinandan)",
       "verseCount": 9,
       "wordCount": 159,
       "readMinutes": 2,
@@ -7849,6 +8151,20 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/rudrashtakam/",
       "pdfUrl": "https://aartibhajan.com/pdf/rudrashtakam.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "శ్రీ రుద్రాష్టకం",
+          "url": "https://aartibhajan.com/te/stotra/rudrashtakam/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-rudrashtakam.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಶ್ರೀ ರುದ್ರಾಷ್ಟಕ",
+          "url": "https://aartibhajan.com/kn/stotra/rudrashtakam/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-rudrashtakam.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -7876,6 +8192,7 @@
       ],
       "composer": "Sant Dnyaneshwar",
       "composerWikidata": "https://www.wikidata.org/wiki/Q1033695",
+      "source": "Dnyaneshwar Gatha (Sant Dnyaneshwar)",
       "verseCount": 4,
       "wordCount": 27,
       "readMinutes": 1,
@@ -7951,6 +8268,7 @@
         "Shree Sadguru Aarti"
       ],
       "composer": "Ramanand",
+      "source": "Traditional Marathi Aarti Sangraha (Ramanand)",
       "verseCount": 4,
       "wordCount": 38,
       "readMinutes": 1,
@@ -7988,6 +8306,7 @@
         "Sakat Mata Ki Katha",
         "Sakat Chauth 2027"
       ],
+      "source": "Traditional Hindi Vrat Katha",
       "verseCount": 0,
       "wordCount": 586,
       "readMinutes": 8,
@@ -8022,6 +8341,7 @@
         "Angarki Sankashti Katha",
         "संकष्टी चतुर्थी व्रत कथा pdf"
       ],
+      "source": "Traditional Marathi Sankashti Vrat Katha",
       "verseCount": 0,
       "wordCount": 296,
       "readMinutes": 4,
@@ -8105,6 +8425,20 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/sankatnashan-ganesh-stotra/",
       "pdfUrl": "https://aartibhajan.com/pdf/sankatnashan-ganesh-stotra.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "సంకటనాశన గణేశ స్తోత్రం",
+          "url": "https://aartibhajan.com/te/stotra/sankatnashan-ganesh-stotra/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-sankatnashan-ganesh-stotra.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಸಂಕಟನಾಶನ ಗಣೇಶ ಸ್ತೋತ್ರ",
+          "url": "https://aartibhajan.com/kn/stotra/sankatnashan-ganesh-stotra/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-sankatnashan-ganesh-stotra.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -8130,6 +8464,7 @@
         "Aarti Santanchi"
       ],
       "composer": "Mahipati",
+      "source": "Traditional Marathi Aarti Sangraha (Mahipati)",
       "verseCount": 6,
       "wordCount": 101,
       "readMinutes": 1,
@@ -8165,6 +8500,7 @@
         "Friday Vrat Katha",
         "16 Shukravar Vrat Katha"
       ],
+      "source": "Traditional Hindi Vrat Katha",
       "verseCount": 0,
       "wordCount": 1055,
       "readMinutes": 14,
@@ -8197,6 +8533,7 @@
         "सफला एकादशी 2027",
         "Saphala Ekadashi 2027"
       ],
+      "source": "Traditional Ekadashi Vrat Katha (Hindi)",
       "verseCount": 0,
       "wordCount": 444,
       "readMinutes": 6,
@@ -8229,6 +8566,7 @@
         "सप्तश्रृंगी आरती"
       ],
       "composer": "Nivrutti",
+      "source": "Traditional Marathi Devi Aarti booklet (Nivrutti)",
       "verseCount": 5,
       "wordCount": 64,
       "readMinutes": 1,
@@ -8268,6 +8606,7 @@
         "ॐ सरस्वत्यै नमः",
         "Om Saraswatyai Namah"
       ],
+      "source": "Traditional Sanskrit Ashtottara Shatanamavali",
       "verseCount": 109,
       "wordCount": 330,
       "readMinutes": 4,
@@ -8380,6 +8719,7 @@
         "Saraswati Puja Aarti",
         "मैया जय सरस्वती माता"
       ],
+      "source": "Traditional Hindi Aarti Sangraha",
       "verseCount": 8,
       "wordCount": 106,
       "readMinutes": 1,
@@ -8452,6 +8792,7 @@
       ],
       "composer": "Samarth Ramdas Swami",
       "composerWikidata": "https://www.wikidata.org/wiki/Q55780",
+      "source": "Traditional Marathi Aarti Sangraha (Samarth Ramdas Swami)",
       "verseCount": 3,
       "wordCount": 48,
       "readMinutes": 1,
@@ -8484,6 +8825,7 @@
         "Satyanarayanachi Aarti"
       ],
       "composer": "Vasudev, son of Moreshwar",
+      "source": "Traditional Marathi Aarti Sangraha (Vasudev, son of Moreshwar)",
       "verseCount": 8,
       "wordCount": 166,
       "readMinutes": 2,
@@ -8559,6 +8901,7 @@
         "Purnima Vrat Katha",
         "पूर्णिमा व्रत कथा"
       ],
+      "source": "Skanda Purana (Reva Khanda) vrat katha tradition",
       "verseCount": 0,
       "wordCount": 1842,
       "readMinutes": 25,
@@ -8596,6 +8939,7 @@
         "Shakambhari Navratri Chalisa"
       ],
       "composer": "Kanta Prasad",
+      "source": "Traditional Hindi Chalisa (Kanta Prasad)",
       "verseCount": 51,
       "wordCount": 487,
       "readMinutes": 6,
@@ -8634,6 +8978,7 @@
         "Shakambhari Mata Aarti PDF",
         "Shakambhari Purnima Aarti"
       ],
+      "source": "Traditional Hindi Aarti Sangraha",
       "verseCount": 5,
       "wordCount": 98,
       "readMinutes": 1,
@@ -8706,6 +9051,7 @@
         "शनिवार आरती",
         "Shanidev Aarti Path"
       ],
+      "source": "Traditional Hindi Aarti Sangraha",
       "verseCount": 5,
       "wordCount": 62,
       "readMinutes": 1,
@@ -8785,6 +9131,7 @@
         "Shingnapur Shani Aarti"
       ],
       "composer": "Rukma",
+      "source": "Traditional Marathi Aarti Sangraha (Rukma)",
       "verseCount": 8,
       "wordCount": 93,
       "readMinutes": 1,
@@ -8820,6 +9167,7 @@
         "Saturday Vrat Katha",
         "Vikramaditya Shani Katha"
       ],
+      "source": "Traditional Hindi Vrat Katha",
       "verseCount": 0,
       "wordCount": 680,
       "readMinutes": 9,
@@ -8857,6 +9205,7 @@
         "Shantakaram Bhujagashayanam Meaning",
         "Yam Brahma Varunendra"
       ],
+      "source": "Vishnu Sahasranama dhyana shloka (Mahabharata tradition)",
       "verseCount": 2,
       "wordCount": 36,
       "readMinutes": 1,
@@ -8884,6 +9233,7 @@
         "सह नाववतु"
       ],
       "source": "Taittiriya Upanishad — Shanti Path",
+      "wikidata": "https://www.wikidata.org/wiki/Q3764782",
       "verseCount": 1,
       "wordCount": 17,
       "readMinutes": 1,
@@ -8918,6 +9268,7 @@
         "षटतिला एकादशी 2027",
         "Shattila Ekadashi 2027"
       ],
+      "source": "Traditional Ekadashi Vrat Katha (Hindi)",
       "verseCount": 0,
       "wordCount": 478,
       "readMinutes": 6,
@@ -8952,6 +9303,7 @@
         "Jai Jai Ji Ganraj Vidya Sukhdata"
       ],
       "composer": "Gosavinandan",
+      "source": "Traditional Hindi Aarti (Gosavinandan)",
       "verseCount": 4,
       "wordCount": 70,
       "readMinutes": 1,
@@ -8989,6 +9341,7 @@
         "Shiv Ashtakam in Hindi",
         "Shiv Ashtakam PDF"
       ],
+      "source": "Traditional Sanskrit Shaiva ashtakam",
       "verseCount": 10,
       "wordCount": 110,
       "readMinutes": 1,
@@ -9029,6 +9382,7 @@
       ],
       "composer": "Ayodhya Das",
       "source": "Traditional Hindi chalisa (Ayodhya Das)",
+      "wikidata": "https://www.wikidata.org/wiki/Q4523618",
       "verseCount": 42,
       "wordCount": 424,
       "readMinutes": 6,
@@ -9036,6 +9390,20 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/shiv-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/shiv-chalisa.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "శ్రీ శివ చాలీసా",
+          "url": "https://aartibhajan.com/te/chalisa/shiv-chalisa/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-shiv-chalisa.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಶ್ರೀ ಶಿವ ಚಾಲೀಸಾ",
+          "url": "https://aartibhajan.com/kn/chalisa/shiv-chalisa/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-shiv-chalisa.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -9067,6 +9435,7 @@
       ],
       "composer": "Pushpadanta",
       "source": "Traditional Sanskrit stotra (Pushpadanta)",
+      "wikidata": "https://www.wikidata.org/wiki/Q7499264",
       "verseCount": 43,
       "wordCount": 678,
       "readMinutes": 9,
@@ -9251,6 +9620,7 @@
         "ॐ शिवाय नमः",
         "Om Shivaya Namah"
       ],
+      "source": "Traditional Sanskrit Ashtottara Shatanamavali",
       "verseCount": 109,
       "wordCount": 330,
       "readMinutes": 4,
@@ -9298,6 +9668,20 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/shiva-manasa-puja/",
       "pdfUrl": "https://aartibhajan.com/pdf/shiva-manasa-puja.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "శ్రీ శివమానస పూజ",
+          "url": "https://aartibhajan.com/te/stotra/shiva-manasa-puja/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-shiva-manasa-puja.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಶ್ರೀ ಶಿವಮಾನಸ ಪೂಜಾ",
+          "url": "https://aartibhajan.com/kn/stotra/shiva-manasa-puja/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-shiva-manasa-puja.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -9404,6 +9788,7 @@
         "Bhajeham Bhajeham"
       ],
       "composer": "Swami Brahmananda",
+      "source": "Traditional Sanskrit stotra (Swami Brahmananda)",
       "verseCount": 10,
       "wordCount": 97,
       "readMinutes": 1,
@@ -9444,6 +9829,7 @@
       "composer": "Goswami Tulsidas",
       "composerWikidata": "https://www.wikidata.org/wiki/Q312976",
       "source": "Vinaya Patrika / Ramcharitmanas tradition",
+      "wikidata": "https://www.wikidata.org/wiki/Q7503843",
       "verseCount": 5,
       "wordCount": 67,
       "readMinutes": 1,
@@ -9481,6 +9867,7 @@
         "Shri Suktam PDF"
       ],
       "source": "ऋग्वेद (खिलसूक्त)",
+      "wikidata": "https://www.wikidata.org/wiki/Q2657213",
       "verseCount": 16,
       "wordCount": 175,
       "readMinutes": 2,
@@ -9488,6 +9875,20 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/shri-suktam/",
       "pdfUrl": "https://aartibhajan.com/pdf/shri-suktam.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "శ్రీ సూక్తం",
+          "url": "https://aartibhajan.com/te/stotra/shri-suktam/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-shri-suktam.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಶ್ರೀ ಸೂಕ್ತ",
+          "url": "https://aartibhajan.com/kn/stotra/shri-suktam/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-shri-suktam.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -9513,6 +9914,7 @@
         "Gajanan Maharaj Dupar Aarti"
       ],
       "composer": "Das Ganu",
+      "source": "Shri Gajanan Maharaj tradition (Das Ganu)",
       "verseCount": 5,
       "wordCount": 91,
       "readMinutes": 1,
@@ -9545,6 +9947,7 @@
         "Shriram Jayram Aarti Marathi"
       ],
       "composer": "Vishnudas Nama",
+      "source": "Traditional Marathi Aarti Sangraha (Vishnudas Nama)",
       "verseCount": 6,
       "wordCount": 53,
       "readMinutes": 1,
@@ -9580,6 +9983,7 @@
         "Divya Divya Deepatkar",
         "Sandhyakalche Shlok"
       ],
+      "source": "Traditional Marathi evening lamp prayer",
       "verseCount": 5,
       "wordCount": 84,
       "readMinutes": 1,
@@ -9623,6 +10027,20 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/siddha-kunjika-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/siddha-kunjika-stotram.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "శ్రీ సిద్ధకుంజికా స్తోత్రం",
+          "url": "https://aartibhajan.com/te/stotra/siddha-kunjika-stotram/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-siddha-kunjika-stotram.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಶ್ರೀ ಸಿದ್ಧಕುಂಜಿಕಾ ಸ್ತೋತ್ರ",
+          "url": "https://aartibhajan.com/kn/stotra/siddha-kunjika-stotram/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-siddha-kunjika-stotram.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -9720,6 +10138,7 @@
         "Mahalaxmi Aarti Marathi",
         "Jyeshtha Gauri Aarti"
       ],
+      "source": "Traditional Marathi Devi Aarti booklet",
       "verseCount": 5,
       "wordCount": 59,
       "readMinutes": 1,
@@ -9755,6 +10174,7 @@
         "Jai Devi Jai Devi Vo Jai Ambe"
       ],
       "composer": "Tryambak",
+      "source": "Traditional Marathi Aarti Sangraha (Tryambak)",
       "verseCount": 6,
       "wordCount": 106,
       "readMinutes": 1,
@@ -9863,6 +10283,7 @@
       "composer": "Goswami Tulsidas",
       "composerWikidata": "https://www.wikidata.org/wiki/Q312976",
       "source": "Shri Ramcharitmanas, Sundar Kand (the fifth sopan)",
+      "wikidata": "https://www.wikidata.org/wiki/Q3633015",
       "verseCount": 344,
       "wordCount": 6416,
       "readMinutes": 86,
@@ -9902,6 +10323,7 @@
         "ॐ अरुणाय नमः",
         "Om Arunaya Namah"
       ],
+      "source": "Traditional Sanskrit Ashtottara Shatanamavali",
       "verseCount": 109,
       "wordCount": 333,
       "readMinutes": 4,
@@ -9944,6 +10366,20 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/surya-ashtakam/",
       "pdfUrl": "https://aartibhajan.com/pdf/surya-ashtakam.pdf",
+      "editions": [
+        {
+          "lang": "te",
+          "name": "సూర్యాష్టకం",
+          "url": "https://aartibhajan.com/te/stotra/surya-ashtakam/",
+          "pdfUrl": "https://aartibhajan.com/pdf/te-surya-ashtakam.pdf"
+        },
+        {
+          "lang": "kn",
+          "name": "ಸೂರ್ಯಾಷ್ಟಕ",
+          "url": "https://aartibhajan.com/kn/stotra/surya-ashtakam/",
+          "pdfUrl": "https://aartibhajan.com/pdf/kn-surya-ashtakam.pdf"
+        }
+      ],
       "lastmod": "2026-12-22"
     },
     {
@@ -9974,6 +10410,7 @@
         "जय सविता जय जयति दिवाकर",
         "Jai Savita Jai Jayati Divakar"
       ],
+      "source": "Traditional Hindi Chalisa",
       "verseCount": 42,
       "wordCount": 393,
       "readMinutes": 5,
@@ -10013,6 +10450,7 @@
         "Chhath Puja Aarti",
         "Ratha Saptami Aarti"
       ],
+      "source": "Traditional Hindi Aarti Sangraha",
       "verseCount": 8,
       "wordCount": 169,
       "readMinutes": 2,
@@ -10131,6 +10569,7 @@
         "ॐ ह्रां मित्राय नमः",
         "ध्येयः सदा सवितृमण्डलमध्यवर्ती"
       ],
+      "source": "Traditional Sanskrit Surya Namaskar mantras",
       "verseCount": 16,
       "wordCount": 88,
       "readMinutes": 1,
@@ -10234,6 +10673,7 @@
       ],
       "composer": "Sant Namdev",
       "composerWikidata": "https://www.wikidata.org/wiki/Q2602417",
+      "source": "Namdev Gatha (Sant Namdev)",
       "verseCount": 4,
       "wordCount": 33,
       "readMinutes": 1,
@@ -10265,6 +10705,7 @@
         "Niloba Tukaram Aarti"
       ],
       "composer": "Niloba",
+      "source": "Tukaram Gatha (Niloba)",
       "verseCount": 6,
       "wordCount": 102,
       "readMinutes": 1,
@@ -10370,6 +10811,7 @@
         "Tulsi Chalisa PDF",
         "Jai Jai Tulsi Bhagwati"
       ],
+      "source": "Traditional Hindi Chalisa",
       "verseCount": 46,
       "wordCount": 492,
       "readMinutes": 7,
@@ -10406,6 +10848,7 @@
         "8 Names of Tulsi",
         "Tulsi Mantra"
       ],
+      "source": "Traditional Sanskrit Vaishnava stotra",
       "verseCount": 11,
       "wordCount": 46,
       "readMinutes": 1,
@@ -10443,6 +10886,7 @@
         "तुलसी विवाह विधि",
         "Tulsi Vivah Vidhi"
       ],
+      "source": "Traditional Kartik Vrat Katha (Hindi)",
       "verseCount": 0,
       "wordCount": 477,
       "readMinutes": 6,
@@ -10515,6 +10959,7 @@
         "Udo Udo Jagdambe Mate",
         "Mahalaxmi Aarti Navratri Ashtami"
       ],
+      "source": "Traditional Marathi Devi Aarti booklet",
       "verseCount": 5,
       "wordCount": 65,
       "readMinutes": 1,
@@ -10554,6 +10999,7 @@
         "Vaibhav Lakshmi Vrat Katha PDF",
         "Shukravar Lakshmi Vrat Katha"
       ],
+      "source": "Traditional Hindi Vrat Katha",
       "verseCount": 0,
       "wordCount": 607,
       "readMinutes": 8,
@@ -10591,6 +11037,7 @@
         "Ganesh Mantra",
         "Nirvighnam Kuru Me Deva"
       ],
+      "source": "Traditional Sanskrit Ganesha dhyana shloka",
       "verseCount": 1,
       "wordCount": 9,
       "readMinutes": 1,
@@ -10658,6 +11105,7 @@
         "शेषाचल अवतार तारक तूं देवा",
         "Tirupati Balaji Aarti"
       ],
+      "source": "Traditional Marathi Aarti Sangraha",
       "verseCount": 3,
       "wordCount": 55,
       "readMinutes": 1,
@@ -10698,6 +11146,7 @@
         "Venkatesha Vasudeva"
       ],
       "composer": "Devidas",
+      "source": "Traditional Marathi stotra (Devidas)",
       "verseCount": 108,
       "wordCount": 1292,
       "readMinutes": 17,
@@ -10733,6 +11182,7 @@
         "Tirupati Balaji Stotra"
       ],
       "composer": "Prativadi Bhayankaram Annan (by tradition)",
+      "source": "Shri Venkatesha Suprabhatam tradition (Prativadi Bhayankaram Annan)",
       "verseCount": 11,
       "wordCount": 110,
       "readMinutes": 1,
@@ -10819,6 +11269,7 @@
         "Mahur Renuka Aarti"
       ],
       "composer": "Vishnudas",
+      "source": "Traditional Marathi Devi Aarti booklet (Vishnudas)",
       "verseCount": 5,
       "wordCount": 169,
       "readMinutes": 2,
@@ -10858,6 +11309,7 @@
         "ॐ विष्णवे नमः",
         "Om Vishnave Namah"
       ],
+      "source": "Traditional Sanskrit Ashtottara Shatanamavali",
       "verseCount": 110,
       "wordCount": 332,
       "readMinutes": 4,
@@ -10985,6 +11437,7 @@
       ],
       "composer": "Sant Janabai",
       "composerWikidata": "https://www.wikidata.org/wiki/Q4215741",
+      "source": "Janabai Gatha (Sant Janabai)",
       "verseCount": 6,
       "wordCount": 36,
       "readMinutes": 1,
@@ -11018,6 +11471,7 @@
       ],
       "composer": "Sant Janabai",
       "composerWikidata": "https://www.wikidata.org/wiki/Q4215741",
+      "source": "Janabai Gatha (Sant Janabai)",
       "verseCount": 4,
       "wordCount": 26,
       "readMinutes": 1,
@@ -11245,6 +11699,16 @@
   ],
   "festivals": [
     {
+      "slug": "ashadhi-ekadashi",
+      "title": {
+        "deva": "आषाढी एकादशी व गुरुपौर्णिमा २०२७",
+        "latn": "Ashadhi Ekadashi & Guru Purnima 2027",
+        "en": "Pandharpur Wari, Vitthal aarti, Haripath and Guru Purnima"
+      },
+      "url": "https://aartibhajan.com/ashadhi-ekadashi/",
+      "wikidata": "https://en.wikipedia.org/wiki/Shayani_Ekadashi"
+    },
+    {
       "slug": "diwali-bhai-dooj",
       "title": {
         "deva": "भाऊबीज २०२७",
@@ -11309,6 +11773,16 @@
       "wikidata": "https://en.wikipedia.org/wiki/Diwali"
     },
     {
+      "slug": "ganesh-chaturthi",
+      "title": {
+        "deva": "गणेश चतुर्थी व गणेशोत्सव २०२७",
+        "latn": "Ganesh Chaturthi & Ganeshotsav 2027",
+        "en": "Ganpati sthapana puja, Atharvashirsha, aarti, Gauri Puja & Visarjan"
+      },
+      "url": "https://aartibhajan.com/ganesh-chaturthi/",
+      "wikidata": "https://en.wikipedia.org/wiki/Ganesh_Chaturthi"
+    },
+    {
       "slug": "gudi-padwa",
       "title": {
         "deva": "गुढीपाडवा २०२७",
@@ -11327,6 +11801,26 @@
       },
       "url": "https://aartibhajan.com/hanuman-jayanti/",
       "wikidata": "https://en.wikipedia.org/wiki/Hanuman_Jayanti"
+    },
+    {
+      "slug": "holi",
+      "title": {
+        "deva": "होळी व रंगपंचमी २०२७",
+        "latn": "Holi & Holika Dahan 2027",
+        "en": "Holika Dahan, Dhulivandan and Rang Panchami: puja vidhi and aarti"
+      },
+      "url": "https://aartibhajan.com/holi/",
+      "wikidata": "https://en.wikipedia.org/wiki/Holi"
+    },
+    {
+      "slug": "janmashtami",
+      "title": {
+        "deva": "श्रीकृष्ण जन्माष्टमी २०२७",
+        "latn": "Krishna Janmashtami 2027",
+        "en": "Midnight Krishna Janma puja, Kunj Bihari aarti, stotras & Gopalakala"
+      },
+      "url": "https://aartibhajan.com/janmashtami/",
+      "wikidata": "https://en.wikipedia.org/wiki/Krishna_Janmashtami"
     },
     {
       "slug": "mahashivratri",
@@ -11397,6 +11891,16 @@
       },
       "url": "https://aartibhajan.com/shakambhari-navratri/",
       "wikidata": "https://en.wikipedia.org/wiki/Shakambhari"
+    },
+    {
+      "slug": "shravan",
+      "title": {
+        "deva": "श्रावण मास व श्रावणी सोमवार २०२७",
+        "latn": "Shravan Somvar & Shravan 2027",
+        "en": "Four Shravan Mondays, Nag Panchami, Varalakshmi, Raksha Bandhan & Pola"
+      },
+      "url": "https://aartibhajan.com/shravan/",
+      "wikidata": "https://en.wikipedia.org/wiki/Shraavana"
     },
     {
       "slug": "vasant-panchami",

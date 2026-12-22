@@ -31,7 +31,7 @@ An open, structured metadata index of **307 complete Hindu devotional texts** (a
 - **Live canonical catalog:** https://aartibhajan.com/catalog.json
 - **Live 2027 festival calendar (.ics):** https://aartibhajan.com/calendar/aartibhajan-2027.ics
 - **Editorial verification standard:** https://aartibhajan.com/about/#editorial
-- **Release:** v6.2.3 (generated 2026-12-22)
+- **Release:** v6.2.5 (generated 2026-12-22)
 - **License:** [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) (attribution to AartiBhajan.com)
 
 > **Metadata only:** This repository contains structured catalog metadata, verse counts, scriptural provenance, verified Wikidata links, and canonical/PDF URLs. Complete distraction-free texts, Roman transliterations, meanings, and printable A4 PDFs are served live at [aartibhajan.com](https://aartibhajan.com/).
@@ -48,8 +48,8 @@ An open, structured metadata index of **307 complete Hindu devotional texts** (a
 | Chalisas (चालीसा) | 21 | https://aartibhajan.com/chalisa/ |
 | Shlokas (श्लोक) | 7 | https://aartibhajan.com/shloka/ |
 
-- **Wikidata entity links (API-verified):** 18 deities, 10 classical composers, 21 canonical works
-- **Documented scriptural/traditional provenance (`source`):** 145 texts
+- **Wikidata entity links (API-verified):** 18 deities, 10 classical composers, 33 canonical works
+- **Documented scriptural/traditional provenance (`source`):** 307 texts
 - **Regional script editions:** [Telugu (/te/)](https://aartibhajan.com/te/) and [Kannada (/kn/)](https://aartibhajan.com/kn/)
 - **Printable PDFs indexed:** 307 text PDFs + 14 pothi booklets
 
@@ -57,7 +57,7 @@ An open, structured metadata index of **307 complete Hindu devotional texts** (a
 
 | File | Description |
 |---|---|
-| `catalog.json` | Full structured catalog (307 texts, 14 pothis, 17 festivals) |
+| `catalog.json` | Full structured catalog (307 texts, 14 pothis, 22 festivals) |
 | `catalog.csv` | Flat UTF-8 CSV table for pandas, R, DuckDB, Excel, and Kaggle |
 | `deities.json` | All 18 deities with Devanagari names, Wikidata Q-IDs, and text counts |
 | `calendar-2027.ics` | RFC 5545 iCalendar of 85 Hindu festivals, Ekadashis, Sankashtis (Pune moonrise) and Pradosh dates |
