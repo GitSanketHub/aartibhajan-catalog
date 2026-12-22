@@ -1,11 +1,37 @@
+---
+license: cc-by-4.0
+task_categories:
+  - text-retrieval
+  - question-answering
+language:
+  - mr
+  - hi
+  - sa
+  - te
+  - kn
+  - en
+pretty_name: AartiBhajan Open Catalog of Hindu Devotional Texts & 2027 Vrat Calendar
+tags:
+  - hinduism
+  - aarti
+  - stotra
+  - chalisa
+  - mantra
+  - wikidata
+  - panchang
+  - metadata
+size_categories:
+  - n<1K
+---
+
 # AartiBhajan — Open Catalog of Hindu Devotional Texts (CC-BY 4.0)
 
-An open, structured metadata index of **307 complete Hindu devotional texts** (aartis, bhajans, mantras, chalisas, stotras, shlokas and vrat kathas) in Marathi, Hindi and Sanskrit — plus Telugu and Kannada script editions, **14 printable festival pothis**, and a **2027 Hindu Festival & Vrat Calendar (75 events, Drik Panchang Pune)** — maintained by [AartiBhajan.com](https://aartibhajan.com/).
+An open, structured metadata index of **307 complete Hindu devotional texts** (aartis, bhajans, mantras, chalisas, stotras, shlokas and vrat kathas) in Marathi, Hindi and Sanskrit — plus Telugu and Kannada script editions, **14 printable festival pothis**, and a **2027 Hindu Festival & Vrat Calendar (85 events, Drik Panchang Pune)** — maintained by [AartiBhajan.com](https://aartibhajan.com/).
 
 - **Live canonical catalog:** https://aartibhajan.com/catalog.json
 - **Live 2027 festival calendar (.ics):** https://aartibhajan.com/calendar/aartibhajan-2027.ics
 - **Editorial verification standard:** https://aartibhajan.com/about/#editorial
-- **Release:** v6.2.0 (generated 2026-12-22)
+- **Release:** v6.2.3 (generated 2026-12-22)
 - **License:** [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) (attribution to AartiBhajan.com)
 
 > **Metadata only:** This repository contains structured catalog metadata, verse counts, scriptural provenance, verified Wikidata links, and canonical/PDF URLs. Complete distraction-free texts, Roman transliterations, meanings, and printable A4 PDFs are served live at [aartibhajan.com](https://aartibhajan.com/).
@@ -23,7 +49,7 @@ An open, structured metadata index of **307 complete Hindu devotional texts** (a
 | Shlokas (श्लोक) | 7 | https://aartibhajan.com/shloka/ |
 
 - **Wikidata entity links (API-verified):** 18 deities, 10 classical composers, 21 canonical works
-- **Documented scriptural/traditional provenance (`source`):** 98 texts
+- **Documented scriptural/traditional provenance (`source`):** 145 texts
 - **Regional script editions:** [Telugu (/te/)](https://aartibhajan.com/te/) and [Kannada (/kn/)](https://aartibhajan.com/kn/)
 - **Printable PDFs indexed:** 307 text PDFs + 14 pothi booklets
 
@@ -34,9 +60,10 @@ An open, structured metadata index of **307 complete Hindu devotional texts** (a
 | `catalog.json` | Full structured catalog (307 texts, 14 pothis, 17 festivals) |
 | `catalog.csv` | Flat UTF-8 CSV table for pandas, R, DuckDB, Excel, and Kaggle |
 | `deities.json` | All 18 deities with Devanagari names, Wikidata Q-IDs, and text counts |
-| `calendar-2027.ics` | RFC 5545 iCalendar of 75 Hindu festivals, Ekadashis, Sankashtis (Pune moonrise) and Pradosh dates |
+| `calendar-2027.ics` | RFC 5545 iCalendar of 85 Hindu festivals, Ekadashis, Sankashtis (Pune moonrise) and Pradosh dates |
 | `datapackage.json` | Frictionless Data Package descriptor |
 | `CITATION.cff` | Citation metadata |
+| `.zenodo.json` | Zenodo DOI metadata descriptor |
 
 ## Quick usage
 

@@ -1066,6 +1066,23 @@ DESCRIPTION:The Ekadashi fast — Vitthal's name through the day\, and his
 URL:https://aartibhajan.com/deity/vitthal/
 END:VEVENT
 BEGIN:VEVENT
+UID:diwali-2027-10-14-0@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Kojagiri Purnima (कोजागरी पौर्णिमा)
+DESCRIPTION:Ashwin Purnima. Lakshmi goes round at night asking "ko jagarti?
+ " — who is awake? — so the house stays up\, milk thickened under the 
+ moon is offered\, and the eldest child is given aukshan. And the dawn kak
+ ad aarti begins today\, sung every morning until Tripuri Purnima.\n\nText
+ s to read:\nJaidev Jaidevi Jai Lakshmi Mata: https://aartibhajan.com/aart
+ i/lakshmi-aarti-marathi/\nMahalakshmi Ashtakam: https://aartibhajan.com/s
+ totra/mahalakshmi-ashtakam/\nKakad Aarti: https://aartibhajan.com/aarti/k
+ akad-aarti/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/di
+ wali/#divas
+URL:https://aartibhajan.com/diwali/#divas
+END:VEVENT
+BEGIN:VEVENT
 UID:sankashti-2027-10-18@aartibhajan.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20271018
@@ -1094,6 +1111,131 @@ DESCRIPTION:The Ekadashi fast — Vitthal's name through the day\, and his
  r-te-dhyan/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/de
  ity/vitthal/
 URL:https://aartibhajan.com/deity/vitthal/
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-2027-10-26-1@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Vasubaras (वसुबारस)
+DESCRIPTION:Govatsa Dwadashi — in Maharashtra\, the first day of Diwali. 
+ In the evening a cow and her calf are worshipped and fed\; the first pana
+ tis at the door.\n\nSource: Drik Panchang (Pune) · https://aartibhajan.c
+ om/diwali/#divas
+URL:https://aartibhajan.com/diwali/#divas
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-2027-10-27-2@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Dhanteras (धनत्रयोदशी)
+DESCRIPTION:Dhanvantari Jayanti. A day to buy new vessels\, gold or new thi
+ ngs\; in the evening a lamp is set outside facing south\, for Yama — th
+ e Yamadeepdaan.\n\nSource: Drik Panchang (Pune) · https://aartibhajan.co
+ m/diwali/dhanteras/
+URL:https://aartibhajan.com/diwali/dhanteras/
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-2027-10-28-3@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Narak Chaturdashi (नरक चतुर्दशी)
+DESCRIPTION:Before dawn\, the abhyanga snan — oil and utane\; before the 
+ bath a bitter karit is crushed underfoot\, for Krishna's killing of Narak
+ asura. Then the faral.\n\nSource: Drik Panchang (Pune) · https://aartibh
+ ajan.com/diwali/choti-diwali/
+URL:https://aartibhajan.com/diwali/choti-diwali/
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-2027-10-29-4@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Lakshmi Pujan (लक्ष्मीपूजन)
+DESCRIPTION:Ashwin Amavasya. At dusk Lakshmi and Kuber are worshipped\, and
+  the new broom\; lahya and batashe are offered\, the aarti is sung\, and 
+ the whole house is lit. The muhurat is in the Puja tab.\n\nTexts to read:
+ \nSukhkarta Dukhharta: https://aartibhajan.com/aarti/sukhkarta-dukhharta/
+ \nJaidev Jaidevi Jai Lakshmi Mata: https://aartibhajan.com/aarti/lakshmi-
+ aarti-marathi/\nJai Devi Jai Devi Jai Mahalakshmi: https://aartibhajan.co
+ m/aarti/mahalakshmi-aarti/\nOm Jai Lakshmi Mata: https://aartibhajan.com/
+ aarti/om-jai-lakshmi-mata/\n\nSource: Drik Panchang (Pune) · https://aar
+ tibhajan.com/diwali/lakshmi-puja/
+URL:https://aartibhajan.com/diwali/lakshmi-puja/
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-2027-10-30-5@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Balipratipada · Diwali Padwa (बलिप्रतिपदा ·
+  दिवाळी पाडवा)
+DESCRIPTION:Kartik Shukla Pratipada — the half of the three and a half mu
+ hurats. King Bali is worshipped: "may troubles pass\, may Bali's kingdom 
+ come"\; the wife does aukshan for her husband. In 2027 both Govardhan Puj
+ a and Balipratipada fall on Saturday 30 October.\n\nSource: Drik Panchang
+  (Pune) · https://aartibhajan.com/diwali/govardhan-puja/
+URL:https://aartibhajan.com/diwali/govardhan-puja/
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-2027-10-31-6@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Bhaubeej (भाऊबीज)
+DESCRIPTION:Yama Dwitiya\, remembering Yamuna feeding her brother Yama: the
+  sister does aukshan for her brother\, and he gives her a gift.\n\nSource
+ : Drik Panchang (Pune) · https://aartibhajan.com/diwali/bhai-dooj/
+URL:https://aartibhajan.com/diwali/bhai-dooj/
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-2027-11-10-7@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Kartiki Ekadashi (कार्तिकी एकादशी)
+DESCRIPTION:Prabodhini (Devutthana) Ekadashi — Vishnu\, asleep since Asha
+ dhi\, wakes\, and Chaturmas ends\; the Kartiki yatra at Pandharpur.\n\nTe
+ xts to read:\nPandurangashtakam: https://aartibhajan.com/stotra/pandurang
+ ashtakam/\nSundar Te Dhyan Ubhe Vitevari: https://aartibhajan.com/bhajan/
+ sundar-te-dhyan/\nVithu Maza Lekurvala: https://aartibhajan.com/bhajan/vi
+ thu-maza-lekurvala/\nTirth Vitthal Kshetra Vitthal: https://aartibhajan.c
+ om/bhajan/tirth-vitthal-kshetra-vitthal/\n\nSource: Drik Panchang (Pune) 
+ · https://aartibhajan.com/diwali/#kartiki
+URL:https://aartibhajan.com/diwali/#kartiki
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-2027-11-11-8@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271115
+SUMMARY:Tulsi Vivah (तुळशी विवाह)
+DESCRIPTION:Kartik Shukla Dwadashi. On any day from Dwadashi to Purnima\, T
+ ulsi is married to Krishna\; after it\, the wedding season begins.\n\nTex
+ ts to read:\nMangalashtak: https://aartibhajan.com/stotra/mangalashtak/\n
+ Jai Devi Jai Devi Jai Maye Tulshi: https://aartibhajan.com/aarti/tulsi-aa
+ rti/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/diwali/tu
+ lsi-vivah/
+URL:https://aartibhajan.com/diwali/tulsi-vivah/
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-2027-11-14-9@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Tripuri Purnima (त्रिपुरारी पौर्णि
+ मा)
+DESCRIPTION:Kartik Purnima — the day Shankar destroyed Tripurasura\; the 
+ temples' deepmals are lit. The last day for Tulsi Vivah. The month of kak
+ ad aarti ends today. Being a Purnima\, many homes also hold the Satyanara
+ yan puja today.\n\nTexts to read:\nKakad Aarti: https://aartibhajan.com/a
+ arti/kakad-aarti/\nLavthavti Vikrala: https://aartibhajan.com/aarti/lavth
+ avti-vikrala/\nSatyanarayan Vrat Katha: https://aartibhajan.com/katha/sat
+ yanarayan-katha-marathi/\n\nSource: Drik Panchang (Pune) · https://aarti
+ bhajan.com/diwali/#divas
+URL:https://aartibhajan.com/diwali/#divas
 END:VEVENT
 BEGIN:VEVENT
 UID:sankashti-2027-11-17@aartibhajan.com
