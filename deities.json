@@ -1,0 +1,153 @@
+{
+  "name": "AartiBhajan Hindu Deities Index",
+  "publisher": "https://aartibhajan.com/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "generated": "2026-12-22",
+  "count": 18,
+  "deities": [
+    {
+      "key": "durga",
+      "nameDeva": "देवी दुर्गा",
+      "nameLatn": "Durga Devi",
+      "wikidata": "https://www.wikidata.org/wiki/Q382973",
+      "textCount": 54,
+      "url": "https://aartibhajan.com/deity/durga/"
+    },
+    {
+      "key": "shiva",
+      "nameDeva": "भगवान शिव",
+      "nameLatn": "Shiva",
+      "wikidata": "https://www.wikidata.org/wiki/Q11378",
+      "textCount": 34,
+      "url": "https://aartibhajan.com/deity/shiva/"
+    },
+    {
+      "key": "vishnu",
+      "nameDeva": "भगवान विष्णू",
+      "nameLatn": "Vishnu",
+      "wikidata": "https://www.wikidata.org/wiki/Q11380",
+      "textCount": 32,
+      "url": "https://aartibhajan.com/deity/vishnu/"
+    },
+    {
+      "key": "vitthal",
+      "nameDeva": "श्री विठ्ठल",
+      "nameLatn": "Vitthal",
+      "wikidata": "https://www.wikidata.org/wiki/Q3296670",
+      "textCount": 25,
+      "url": "https://aartibhajan.com/deity/vitthal/"
+    },
+    {
+      "key": "datta",
+      "nameDeva": "श्री दत्तात्रेय",
+      "nameLatn": "Dattatreya",
+      "wikidata": "https://www.wikidata.org/wiki/Q850805",
+      "textCount": 19,
+      "url": "https://aartibhajan.com/deity/datta/"
+    },
+    {
+      "key": "ganesh",
+      "nameDeva": "श्री गणेश",
+      "nameLatn": "Ganesh",
+      "wikidata": "https://www.wikidata.org/wiki/Q1579",
+      "textCount": 18,
+      "url": "https://aartibhajan.com/deity/ganesh/"
+    },
+    {
+      "key": "lakshmi",
+      "nameDeva": "देवी लक्ष्मी",
+      "nameLatn": "Lakshmi",
+      "wikidata": "https://www.wikidata.org/wiki/Q131443",
+      "textCount": 18,
+      "url": "https://aartibhajan.com/deity/lakshmi/"
+    },
+    {
+      "key": "guru",
+      "nameDeva": "सद्‌गुरू",
+      "nameLatn": "Sadguru",
+      "wikidata": "https://www.wikidata.org/wiki/Q484260",
+      "textCount": 16,
+      "url": "https://aartibhajan.com/deity/guru/"
+    },
+    {
+      "key": "krishna",
+      "nameDeva": "श्रीकृष्ण",
+      "nameLatn": "Krishna",
+      "wikidata": "https://www.wikidata.org/wiki/Q42891",
+      "textCount": 15,
+      "url": "https://aartibhajan.com/deity/krishna/"
+    },
+    {
+      "key": "rama",
+      "nameDeva": "श्रीराम",
+      "nameLatn": "Rama",
+      "wikidata": "https://www.wikidata.org/wiki/Q160213",
+      "textCount": 13,
+      "url": "https://aartibhajan.com/deity/rama/"
+    },
+    {
+      "key": "hanuman",
+      "nameDeva": "श्री हनुमान",
+      "nameLatn": "Hanuman",
+      "wikidata": "https://www.wikidata.org/wiki/Q188618",
+      "textCount": 10,
+      "url": "https://aartibhajan.com/deity/hanuman/"
+    },
+    {
+      "key": "surya",
+      "nameDeva": "सूर्यदेव",
+      "nameLatn": "Surya Dev",
+      "wikidata": "https://www.wikidata.org/wiki/Q204418",
+      "textCount": 9,
+      "url": "https://aartibhajan.com/deity/surya/"
+    },
+    {
+      "key": "shani",
+      "nameDeva": "शनिदेव",
+      "nameLatn": "Shani Dev",
+      "wikidata": "https://www.wikidata.org/wiki/Q1296733",
+      "textCount": 6,
+      "url": "https://aartibhajan.com/deity/shani/"
+    },
+    {
+      "key": "saraswati",
+      "nameDeva": "देवी सरस्वती",
+      "nameLatn": "Saraswati",
+      "wikidata": "https://www.wikidata.org/wiki/Q58838",
+      "textCount": 5,
+      "url": "https://aartibhajan.com/deity/saraswati/"
+    },
+    {
+      "key": "balaji",
+      "nameDeva": "श्री व्यंकटेश",
+      "nameLatn": "Venkatesh Balaji",
+      "wikidata": "https://www.wikidata.org/wiki/Q2668647",
+      "textCount": 4,
+      "url": "https://aartibhajan.com/deity/balaji/"
+    },
+    {
+      "key": "gajanan",
+      "nameDeva": "श्री गजानन महाराज",
+      "nameLatn": "Gajanan Maharaj",
+      "wikidata": "https://www.wikidata.org/wiki/Q3630688",
+      "textCount": 3,
+      "url": "https://aartibhajan.com/deity/gajanan/"
+    },
+    {
+      "key": "swami-samarth",
+      "nameDeva": "श्री स्वामी समर्थ",
+      "nameLatn": "Swami Samarth",
+      "wikidata": "https://www.wikidata.org/wiki/Q7230699",
+      "textCount": 3,
+      "url": "https://aartibhajan.com/deity/swami-samarth/"
+    },
+    {
+      "key": "khandoba",
+      "nameDeva": "श्री खंडोबा",
+      "nameLatn": "Khandoba",
+      "wikidata": "https://www.wikidata.org/wiki/Q638964",
+      "textCount": 2,
+      "url": "https://aartibhajan.com/deity/khandoba/"
+    }
+  ]
+}

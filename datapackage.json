@@ -1,0 +1,150 @@
+{
+  "profile": "tabular-data-package",
+  "name": "aartibhajan-hindu-devotional-catalog",
+  "title": "AartiBhajan — Open Catalog of Hindu Devotional Texts & 2027 Vrat Calendar",
+  "description": "Structured metadata index of complete Hindu devotional texts (aartis, bhajans, mantras, chalisas, stotras, shlokas and kathas) in Marathi, Hindi, Sanskrit, Telugu and Kannada — with verified Wikidata entity links, verse counts, scriptural provenance, canonical URLs, printable PDF links, and a Drik Panchang (Pune) 2027 festival/vrat iCalendar.",
+  "version": "6.1.2",
+  "homepage": "https://aartibhajan.com/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AartiBhajan.com",
+      "path": "https://aartibhajan.com/catalog.json"
+    }
+  ],
+  "keywords": [
+    "hinduism",
+    "aarti",
+    "stotra",
+    "chalisa",
+    "mantra",
+    "marathi",
+    "hindi",
+    "sanskrit",
+    "telugu",
+    "kannada",
+    "wikidata",
+    "panchang",
+    "devotional-literature"
+  ],
+  "resources": [
+    {
+      "name": "catalog-csv",
+      "path": "catalog.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "slug",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "type": "string"
+          },
+          {
+            "name": "lang",
+            "type": "string"
+          },
+          {
+            "name": "searchLang",
+            "type": "string"
+          },
+          {
+            "name": "deity",
+            "type": "string"
+          },
+          {
+            "name": "deityWikidata",
+            "type": "string"
+          },
+          {
+            "name": "titleDeva",
+            "type": "string"
+          },
+          {
+            "name": "titleLatn",
+            "type": "string"
+          },
+          {
+            "name": "titleEn",
+            "type": "string"
+          },
+          {
+            "name": "composer",
+            "type": "string"
+          },
+          {
+            "name": "composerWikidata",
+            "type": "string"
+          },
+          {
+            "name": "source",
+            "type": "string"
+          },
+          {
+            "name": "wikidata",
+            "type": "string"
+          },
+          {
+            "name": "verseCount",
+            "type": "integer"
+          },
+          {
+            "name": "hasBhavarth",
+            "type": "boolean"
+          },
+          {
+            "name": "hasEnglishMeaning",
+            "type": "boolean"
+          },
+          {
+            "name": "editions",
+            "type": "string"
+          },
+          {
+            "name": "url",
+            "type": "string"
+          },
+          {
+            "name": "pdfUrl",
+            "type": "string"
+          },
+          {
+            "name": "lastmod",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "catalog-json",
+      "path": "catalog.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "deities",
+      "path": "deities.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8"
+    },
+    {
+      "name": "calendar-2027",
+      "path": "calendar-2027.ics",
+      "format": "ics",
+      "mediatype": "text/calendar",
+      "encoding": "utf-8"
+    }
+  ]
+}
