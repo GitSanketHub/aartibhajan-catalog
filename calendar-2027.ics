@@ -524,6 +524,35 @@ DESCRIPTION:The Ekadashi fast — Vitthal's name through the day\, and his
 URL:https://aartibhajan.com/deity/vitthal/
 END:VEVENT
 BEGIN:VEVENT
+UID:holi-2027-03-21-0@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Holika Dahan · Holi (होलिका दहन · होळी)
+DESCRIPTION:Phalguna Purnima — evening Holika puja and bonfire\, remember
+ ing Bhakta Prahlad.\n\nTexts to read:\nSukhkarta Dukhharta: https://aarti
+ bhajan.com/aarti/sukhkarta-dukhharta/\nOm Jai Jagdish Hare: https://aarti
+ bhajan.com/aarti/om-jai-jagdish-hare/\nLakshmi Narasimha Karavalamba Stot
+ ram: https://aartibhajan.com/stotra/narasimha-karavalamba-stotram/\nAarti
+  Kunj Bihari Ki: https://aartibhajan.com/aarti/aarti-kunj-bihari-ki/\n\nS
+ ource: Drik Panchang (Pune) · https://aartibhajan.com/holi/#puja
+URL:https://aartibhajan.com/holi/#puja
+END:VEVENT
+BEGIN:VEVENT
+UID:holi-2027-03-22-1@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Dhulivandan (धूलिवंदन)
+DESCRIPTION:Phalguna Krishna Pratipada — the festival of colours across N
+ orth India\, and Dhulivandan in Maharashtra.\n\nTexts to read:\nAarti Kun
+ j Bihari Ki: https://aartibhajan.com/aarti/aarti-kunj-bihari-ki/\nHare Ra
+ ma Hare Krishna: https://aartibhajan.com/bhajan/hare-krishna-maha-mantra/
+ \nMadhurashtakam: https://aartibhajan.com/stotra/madhurashtakam/\n\nSourc
+ e: Drik Panchang (Pune) · https://aartibhajan.com/holi/#aarti
+URL:https://aartibhajan.com/holi/#aarti
+END:VEVENT
+BEGIN:VEVENT
 UID:sankashti-2027-03-25@aartibhajan.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270325
@@ -538,6 +567,20 @@ DESCRIPTION:Ganesha's fast — kept until moonrise\, and broken after seein
  vashirsha: https://aartibhajan.com/stotra/ganpati-atharvashirsha/\n\nSour
  ce: Drik Panchang (Pune) · https://aartibhajan.com/deity/ganesh/
 URL:https://aartibhajan.com/deity/ganesh/
+END:VEVENT
+BEGIN:VEVENT
+UID:holi-2027-03-27-2@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:Rang Panchami (रंगपंचमी)
+DESCRIPTION:Phalguna Krishna Panchami — the fifth day of colours in Mahar
+ ashtra and Malwa\, closing the Shimga season.\n\nTexts to read:\nAarti Ku
+ nj Bihari Ki: https://aartibhajan.com/aarti/aarti-kunj-bihari-ki/\nOm Jai
+  Jagdish Hare: https://aartibhajan.com/aarti/om-jai-jagdish-hare/\nRadha 
+ Chalisa: https://aartibhajan.com/chalisa/radha-chalisa/\n\nSource: Drik P
+ anchang (Pune) · https://aartibhajan.com/holi/#aarti
+URL:https://aartibhajan.com/holi/#aarti
 END:VEVENT
 BEGIN:VEVENT
 UID:ekadashi-2027-04-02@aartibhajan.com
@@ -779,7 +822,7 @@ DESCRIPTION:The Ekadashi fast — Vitthal's name through the day\, and his
 URL:https://aartibhajan.com/deity/vitthal/
 END:VEVENT
 BEGIN:VEVENT
-UID:ashadhi-2027@aartibhajan.com
+UID:ashadhi-ekadashi-2027-07-14-0@aartibhajan.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
@@ -790,11 +833,12 @@ DESCRIPTION:Ashadha Shukla Ekadashi — the day the wari reaches Pandharpur
  thale/\nYuge Atthavis: https://aartibhajan.com/aarti/yuge-atthavis/\nSund
  ar Te Dhyan Ubhe Vitevari: https://aartibhajan.com/bhajan/sundar-te-dhyan
  /\nPandurangashtakam: https://aartibhajan.com/stotra/pandurangashtakam/\n
- \nSource: Drik Panchang (Pune) · https://aartibhajan.com/deity/vitthal/
-URL:https://aartibhajan.com/deity/vitthal/
+ \nSource: Drik Panchang (Pune) · https://aartibhajan.com/ashadhi-ekadash
+ i/#aarti
+URL:https://aartibhajan.com/ashadhi-ekadashi/#aarti
 END:VEVENT
 BEGIN:VEVENT
-UID:guru-purnima-2027@aartibhajan.com
+UID:ashadhi-ekadashi-2027-07-18-1@aartibhajan.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
@@ -804,9 +848,9 @@ DESCRIPTION:Ashadha Purnima — Vyasa Purnima\, the day the guru is worship
  aarti/ovala-ovala/\nAarti Sadgururayachi: https://aartibhajan.com/aarti/a
  arti-sadgururayachi/\nKarunatripadi: https://aartibhajan.com/stotra/karun
  atripadi/\nSwami Samarth Aarti: https://aartibhajan.com/aarti/swami-samar
- th-aarti/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/deit
- y/datta/
-URL:https://aartibhajan.com/deity/datta/
+ th-aarti/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/asha
+ dhi-ekadashi/#guru
+URL:https://aartibhajan.com/ashadhi-ekadashi/#guru
 END:VEVENT
 BEGIN:VEVENT
 UID:sankashti-2027-07-22@aartibhajan.com
@@ -839,6 +883,20 @@ DESCRIPTION:The Ekadashi fast — Vitthal's name through the day\, and his
 URL:https://aartibhajan.com/deity/vitthal/
 END:VEVENT
 BEGIN:VEVENT
+UID:shravan-2027-08-06-0@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Nag Panchami (नागपंचमी)
+DESCRIPTION:Shravana Shukla Panchami — worship of the Naga deities\, with
+  offerings of milk and puffed grain.\n\nTexts to read:\nLavthavti Vikrala
+ : https://aartibhajan.com/aarti/lavthavti-vikrala/\nOm Namah Shivaya: htt
+ ps://aartibhajan.com/mantra/om-namah-shivaya/\nShiv Panchakshar Stotra: h
+ ttps://aartibhajan.com/stotra/shiv-panchakshar-stotra/\n\nSource: Drik Pa
+ nchang (Pune) · https://aartibhajan.com/shravan/#somvar
+URL:https://aartibhajan.com/shravan/#somvar
+END:VEVENT
+BEGIN:VEVENT
 UID:shravan-somvar-2027-08-09@aartibhajan.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270809
@@ -849,9 +907,9 @@ DESCRIPTION:A Monday of Shravan — Shiva's vrat and fast.\n\nTexts to read
  m Namah Shivaya: https://aartibhajan.com/mantra/om-namah-shivaya/\nShiv P
  anchakshar Stotra: https://aartibhajan.com/stotra/shiv-panchakshar-stotra
  /\nSolah Somvar Vrat Katha: https://aartibhajan.com/katha/solah-somvar-vr
- at-katha/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/deit
- y/shiva/
-URL:https://aartibhajan.com/deity/shiva/
+ at-katha/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/shra
+ van/
+URL:https://aartibhajan.com/shravan/
 END:VEVENT
 BEGIN:VEVENT
 UID:ekadashi-2027-08-12@aartibhajan.com
@@ -869,6 +927,21 @@ DESCRIPTION:The Ekadashi fast — Vitthal's name through the day\, and his
 URL:https://aartibhajan.com/deity/vitthal/
 END:VEVENT
 BEGIN:VEVENT
+UID:shravan-2027-08-13-1@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Varad Lakshmi Vrat (वरदलक्ष्मी व्रत)
+DESCRIPTION:The Friday before Shravana Purnima — Varalakshmi Vrat\, readi
+ ng Shri Suktam and Mahalakshmi Ashtakam.\n\nTexts to read:\nShri Suktam: 
+ https://aartibhajan.com/stotra/shri-suktam/\nMahalakshmi Ashtakam: https:
+ //aartibhajan.com/stotra/mahalakshmi-ashtakam/\nJaidev Jaidevi Jai Lakshm
+ i Mata: https://aartibhajan.com/aarti/lakshmi-aarti-marathi/\nOm Jai Laks
+ hmi Mata: https://aartibhajan.com/aarti/om-jai-lakshmi-mata/\n\nSource: D
+ rik Panchang (Pune) · https://aartibhajan.com/shravan/#stotra
+URL:https://aartibhajan.com/shravan/#stotra
+END:VEVENT
+BEGIN:VEVENT
 UID:shravan-somvar-2027-08-16@aartibhajan.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270816
@@ -879,9 +952,24 @@ DESCRIPTION:A Monday of Shravan — Shiva's vrat and fast.\n\nTexts to read
  m Namah Shivaya: https://aartibhajan.com/mantra/om-namah-shivaya/\nShiv P
  anchakshar Stotra: https://aartibhajan.com/stotra/shiv-panchakshar-stotra
  /\nSolah Somvar Vrat Katha: https://aartibhajan.com/katha/solah-somvar-vr
- at-katha/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/deit
- y/shiva/
-URL:https://aartibhajan.com/deity/shiva/
+ at-katha/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/shra
+ van/
+URL:https://aartibhajan.com/shravan/
+END:VEVENT
+BEGIN:VEVENT
+UID:shravan-2027-08-17-2@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Narali Purnima & Raksha Bandhan (नारळी पौर्णि
+ मा व रक्षाबंधन)
+DESCRIPTION:Shravana Purnima — Narali Purnima along the Konkan coast and 
+ Raksha Bandhan across India.\n\nTexts to read:\nSukhkarta Dukhharta: http
+ s://aartibhajan.com/aarti/sukhkarta-dukhharta/\nOm Jai Jagdish Hare: http
+ s://aartibhajan.com/aarti/om-jai-jagdish-hare/\nJai Jai Dindayala: https:
+ //aartibhajan.com/aarti/satyanarayan-aarti/\n\nSource: Drik Panchang (Pun
+ e) · https://aartibhajan.com/shravan/#somvar
+URL:https://aartibhajan.com/shravan/#somvar
 END:VEVENT
 BEGIN:VEVENT
 UID:sankashti-2027-08-20@aartibhajan.com
@@ -910,12 +998,12 @@ DESCRIPTION:A Monday of Shravan — Shiva's vrat and fast.\n\nTexts to read
  m Namah Shivaya: https://aartibhajan.com/mantra/om-namah-shivaya/\nShiv P
  anchakshar Stotra: https://aartibhajan.com/stotra/shiv-panchakshar-stotra
  /\nSolah Somvar Vrat Katha: https://aartibhajan.com/katha/solah-somvar-vr
- at-katha/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/deit
- y/shiva/
-URL:https://aartibhajan.com/deity/shiva/
+ at-katha/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/shra
+ van/
+URL:https://aartibhajan.com/shravan/
 END:VEVENT
 BEGIN:VEVENT
-UID:janmashtami-2027@aartibhajan.com
+UID:janmashtami-2027-08-25-0@aartibhajan.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
@@ -926,8 +1014,24 @@ DESCRIPTION:Shravana Krishna Ashtami — Krishna's birth at midnight\; the
  hari Ki: https://aartibhajan.com/aarti/aarti-kunj-bihari-ki/\nHare Rama H
  are Krishna: https://aartibhajan.com/bhajan/hare-krishna-maha-mantra/\nOm
   Jai Jagdish Hare: https://aartibhajan.com/aarti/om-jai-jagdish-hare/\n\n
- Source: Drik Panchang (Pune) · https://aartibhajan.com/deity/krishna/
-URL:https://aartibhajan.com/deity/krishna/
+ Source: Drik Panchang (Pune) · https://aartibhajan.com/janmashtami/#puja
+URL:https://aartibhajan.com/janmashtami/#puja
+END:VEVENT
+BEGIN:VEVENT
+UID:janmashtami-2027-08-26-1@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+SUMMARY:Gopalakala · Dahi Handi (गोपाळकाला · दही
+ हंडी)
+DESCRIPTION:Shravana Krishna Navami — Dahi Handi and Gopalakala across Ma
+ harashtra\, sharing the spiced curd-and-poha kala prasad.\n\nTexts to rea
+ d:\nAarti Kunj Bihari Ki: https://aartibhajan.com/aarti/aarti-kunj-bihari
+ -ki/\nMadhurashtakam: https://aartibhajan.com/stotra/madhurashtakam/\nHar
+ e Rama Hare Krishna: https://aartibhajan.com/bhajan/hare-krishna-maha-man
+ tra/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/janmashta
+ mi/#aarti
+URL:https://aartibhajan.com/janmashtami/#aarti
 END:VEVENT
 BEGIN:VEVENT
 UID:ekadashi-2027-08-28@aartibhajan.com
@@ -954,12 +1058,41 @@ DESCRIPTION:A Monday of Shravan — Shiva's vrat and fast.\n\nTexts to read
  m Namah Shivaya: https://aartibhajan.com/mantra/om-namah-shivaya/\nShiv P
  anchakshar Stotra: https://aartibhajan.com/stotra/shiv-panchakshar-stotra
  /\nSolah Somvar Vrat Katha: https://aartibhajan.com/katha/solah-somvar-vr
- at-katha/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/deit
- y/shiva/
-URL:https://aartibhajan.com/deity/shiva/
+ at-katha/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/shra
+ van/
+URL:https://aartibhajan.com/shravan/
 END:VEVENT
 BEGIN:VEVENT
-UID:ganeshotsav-2027@aartibhajan.com
+UID:shravan-2027-08-31-3@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Pithori Amavasya & Pola (पिठोरी अमावास्
+ या व बैलपोळा)
+DESCRIPTION:Shravana Amavasya — the closing day of Shravan\, observed as 
+ Pola and Pithori Amavasya in Maharashtra.\n\nTexts to read:\nLavthavti Vi
+ krala: https://aartibhajan.com/aarti/lavthavti-vikrala/\nShivlilamrut Adh
+ yay 11: https://aartibhajan.com/stotra/shivlilamrut-adhyay-11/\nOm Namah 
+ Shivaya: https://aartibhajan.com/mantra/om-namah-shivaya/\n\nSource: Drik
+  Panchang (Pune) · https://aartibhajan.com/shravan/#somvar
+URL:https://aartibhajan.com/shravan/#somvar
+END:VEVENT
+BEGIN:VEVENT
+UID:ganesh-chaturthi-2027-09-03-0@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Hartalika Teej (हरतालिका तीज)
+DESCRIPTION:Bhadrapada Shukla Tritiya — the eve of Ganesh Chaturthi\, obs
+ erved with Shiva-Parvati puja.\n\nTexts to read:\nLavthavti Vikrala: http
+ s://aartibhajan.com/aarti/lavthavti-vikrala/\nOm Jai Shiv Omkara: https:/
+ /aartibhajan.com/aarti/om-jai-shiv-omkara/\nParvati Chalisa: https://aart
+ ibhajan.com/chalisa/parvati-chalisa/\n\nSource: Drik Panchang (Pune) · h
+ ttps://aartibhajan.com/ganesh-chaturthi/#aarti
+URL:https://aartibhajan.com/ganesh-chaturthi/#aarti
+END:VEVENT
+BEGIN:VEVENT
+UID:ganesh-chaturthi-2027-09-04-1@aartibhajan.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270915
@@ -972,22 +1105,23 @@ DESCRIPTION:Bhadrapada Shukla Chaturthi — Ganpati is installed\; the visa
   https://aartibhajan.com/stotra/ganpati-atharvashirsha/\nMantra Pushpanja
  li: https://aartibhajan.com/mantra/mantra-pushpanjali/\nGhalin Lotangan: 
  https://aartibhajan.com/mantra/ghalin-lotangan/\n\nSource: Drik Panchang 
- (Pune) · https://aartibhajan.com/deity/ganesh/
-URL:https://aartibhajan.com/deity/ganesh/
+ (Pune) · https://aartibhajan.com/ganesh-chaturthi/#puja
+URL:https://aartibhajan.com/ganesh-chaturthi/#puja
 END:VEVENT
 BEGIN:VEVENT
-UID:gauri-2027@aartibhajan.com
+UID:ganesh-chaturthi-2027-09-07-2@aartibhajan.com
 DTSTAMP:20261222T000000Z
 DTSTART;VALUE=DATE:20270907
 DTEND;VALUE=DATE:20270910
 SUMMARY:Jyeshtha Gauri (ज्येष्ठा गौरी)
-DESCRIPTION:Gauri is welcomed\, worshipped the next day and given leave on 
- the third.\n\nTexts to read:\nDurge Durghat Bhari: https://aartibhajan.co
- m/aarti/durge-durghat-bhari/\nYei Ho Vitthale: https://aartibhajan.com/aa
- rti/yei-ho-vitthale/\nOvala Ovala: https://aartibhajan.com/aarti/ovala-ov
- ala/\nLavthavti Vikrala: https://aartibhajan.com/aarti/lavthavti-vikrala/
- \n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/deity/durga/
-URL:https://aartibhajan.com/deity/durga/
+DESCRIPTION:Gauri is welcomed (7 Sep)\, worshipped the next day (8 Sep) and
+  given leave on the third (9 Sep).\n\nTexts to read:\nDurge Durghat Bhari
+ : https://aartibhajan.com/aarti/durge-durghat-bhari/\nYei Ho Vitthale: ht
+ tps://aartibhajan.com/aarti/yei-ho-vitthale/\nOvala Ovala: https://aartib
+ hajan.com/aarti/ovala-ovala/\nLavthavti Vikrala: https://aartibhajan.com/
+ aarti/lavthavti-vikrala/\n\nSource: Drik Panchang (Pune) · https://aarti
+ bhajan.com/ganesh-chaturthi/#gauri
+URL:https://aartibhajan.com/ganesh-chaturthi/#gauri
 END:VEVENT
 BEGIN:VEVENT
 UID:ekadashi-2027-09-11@aartibhajan.com
@@ -1002,6 +1136,23 @@ DESCRIPTION:The Ekadashi fast — Vitthal's name through the day\, and his
  r-te-dhyan/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/de
  ity/vitthal/
 URL:https://aartibhajan.com/deity/vitthal/
+END:VEVENT
+BEGIN:VEVENT
+UID:ganesh-chaturthi-2027-09-14-3@aartibhajan.com
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Anant Chaturdashi · Ganesh Visarjan (अनंत चतुर्
+ दशी · गणपती विसर्जन)
+DESCRIPTION:Bhadrapada Shukla Chaturdashi — the tenth day of Ganeshotsav\
+ , with uttar-puja and Ganpati Visarjan.\n\nTexts to read:\nSukhkarta Dukh
+ harta: https://aartibhajan.com/aarti/sukhkarta-dukhharta/\nShendur Lal Ch
+ adhayo Achchha Gajmukhko: https://aartibhajan.com/aarti/shendur-lal-chadh
+ ayo/\nGanpati Atharvashirsha: https://aartibhajan.com/stotra/ganpati-atha
+ rvashirsha/\nMantra Pushpanjali: https://aartibhajan.com/mantra/mantra-pu
+ shpanjali/\n\nSource: Drik Panchang (Pune) · https://aartibhajan.com/gan
+ esh-chaturthi/#aarti
+URL:https://aartibhajan.com/ganesh-chaturthi/#aarti
 END:VEVENT
 BEGIN:VEVENT
 UID:sankashti-2027-09-19@aartibhajan.com

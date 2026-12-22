@@ -26,7 +26,7 @@ size_categories:
 
 # AartiBhajan — Open Catalog of Hindu Devotional Texts (CC-BY 4.0)
 
-An open, structured metadata index of **307 complete Hindu devotional texts** (aartis, bhajans, mantras, chalisas, stotras, shlokas and vrat kathas) in Marathi, Hindi and Sanskrit — plus Telugu and Kannada script editions, **14 printable festival pothis**, and a **2027 Hindu Festival & Vrat Calendar (85 events, Drik Panchang Pune)** — maintained by [AartiBhajan.com](https://aartibhajan.com/).
+An open, structured metadata index of **307 complete Hindu devotional texts** (aartis, bhajans, mantras, chalisas, stotras, shlokas and vrat kathas) in Marathi, Hindi and Sanskrit — plus Telugu and Kannada script editions, **14 printable festival pothis**, and a **2027 Hindu Festival & Vrat Calendar (95 events, Drik Panchang Pune)** — maintained by [AartiBhajan.com](https://aartibhajan.com/).
 
 - **Live canonical catalog:** https://aartibhajan.com/catalog.json
 - **Live 2027 festival calendar (.ics):** https://aartibhajan.com/calendar/aartibhajan-2027.ics
@@ -60,7 +60,7 @@ An open, structured metadata index of **307 complete Hindu devotional texts** (a
 | `catalog.json` | Full structured catalog (307 texts, 14 pothis, 22 festivals) |
 | `catalog.csv` | Flat UTF-8 CSV table for pandas, R, DuckDB, Excel, and Kaggle |
 | `deities.json` | All 18 deities with Devanagari names, Wikidata Q-IDs, and text counts |
-| `calendar-2027.ics` | RFC 5545 iCalendar of 85 Hindu festivals, Ekadashis, Sankashtis (Pune moonrise) and Pradosh dates |
+| `calendar-2027.ics` | RFC 5545 iCalendar of 95 Hindu festivals, Ekadashis, Sankashtis (Pune moonrise) and Pradosh dates |
 | `datapackage.json` | Frictionless Data Package descriptor |
 | `CITATION.cff` | Citation metadata |
 | `.zenodo.json` | Zenodo DOI metadata descriptor |
