@@ -5,8 +5,8 @@ type: dataset
 authors:
   - name: "AartiBhajan"
     website: "https://aartibhajan.com/"
-version: "6.2.5"
-date-released: "2026-12-22"
+version: "6.2.8"
+date-released: "2026-12-24"
 license: CC-BY-4.0
 url: "https://aartibhajan.com/catalog.json"
 keywords:

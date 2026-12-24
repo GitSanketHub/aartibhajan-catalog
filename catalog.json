@@ -2,7 +2,7 @@
   "name": "AartiBhajan Hindu Devotional Texts Catalog",
   "publisher": "https://aartibhajan.com/",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "generated": "2026-12-22",
+  "generated": "2026-12-24",
   "count": 307,
   "texts": [
     {
@@ -35,7 +35,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/bhajan/aai-aai-mhanuni/",
       "pdfUrl": "https://aartibhajan.com/pdf/aai-aai-mhanuni.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-08-23"
     },
     {
       "slug": "aarti-anantabhuja",
@@ -67,7 +67,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/aarti-anantabhuja/",
       "pdfUrl": "https://aartibhajan.com/pdf/aarti-anantabhuja.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "aarti-dnyanraja",
@@ -99,7 +99,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/aarti-dnyanraja/",
       "pdfUrl": "https://aartibhajan.com/pdf/aarti-dnyanraja.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "aarti-eknatha",
@@ -132,7 +132,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/aarti-eknatha/",
       "pdfUrl": "https://aartibhajan.com/pdf/aarti-eknatha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "aarti-karu-ambikela",
@@ -165,7 +165,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/aarti-karu-ambikela/",
       "pdfUrl": "https://aartibhajan.com/pdf/aarti-karu-ambikela.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "aarti-kije-hanuman-lala-ki",
@@ -238,7 +238,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/aarti-kunj-bihari-ki/",
       "pdfUrl": "https://aartibhajan.com/pdf/aarti-kunj-bihari-ki.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "aarti-sadgururayachi",
@@ -274,7 +274,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/aarti-sadgururayachi/",
       "pdfUrl": "https://aartibhajan.com/pdf/aarti-sadgururayachi.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-16"
     },
     {
       "slug": "aarti-saibaba",
@@ -311,7 +311,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/aarti-saibaba/",
       "pdfUrl": "https://aartibhajan.com/pdf/aarti-saibaba.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-14"
     },
     {
       "slug": "aarti-tukarama",
@@ -346,7 +346,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/aarti-tukarama/",
       "pdfUrl": "https://aartibhajan.com/pdf/aarti-tukarama.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "achyutashtakam",
@@ -384,7 +384,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/achyutashtakam/",
       "pdfUrl": "https://aartibhajan.com/pdf/achyutashtakam.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "adishaktiche-kautuk",
@@ -420,7 +420,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/adishaktiche-kautuk/",
       "pdfUrl": "https://aartibhajan.com/pdf/adishaktiche-kautuk.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-16"
     },
     {
       "slug": "aditya-hridayam",
@@ -475,7 +475,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-aditya-hridayam.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "agahan-guruvar-vrat-katha",
@@ -517,7 +517,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/agahan-guruvar-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/agahan-guruvar-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "aikoni-krishnakirti",
@@ -548,7 +548,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/aikoni-krishnakirti/",
       "pdfUrl": "https://aartibhajan.com/pdf/aikoni-krishnakirti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "ambecha-jogwa",
@@ -583,10 +583,10 @@
       "wordCount": 126,
       "readMinutes": 2,
       "hasBhavarth": true,
-      "hasEnglishMeaning": false,
+      "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/ambecha-jogwa/",
       "pdfUrl": "https://aartibhajan.com/pdf/ambecha-jogwa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-24"
     },
     {
       "slug": "amhi-chuklo-jari-tari-kahi",
@@ -618,7 +618,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/amhi-chuklo-jari-tari-kahi/",
       "pdfUrl": "https://aartibhajan.com/pdf/amhi-chuklo-jari-tari-kahi.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-16"
     },
     {
       "slug": "anadi-nirgun-pragatali-bhavani",
@@ -659,7 +659,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/anadi-nirgun-pragatali-bhavani/",
       "pdfUrl": "https://aartibhajan.com/pdf/anadi-nirgun-pragatali-bhavani.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "anandache-dohi",
@@ -694,7 +694,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/anandache-dohi/",
       "pdfUrl": "https://aartibhajan.com/pdf/anandache-dohi.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-21"
     },
     {
       "slug": "annapurna-mata-aarti",
@@ -731,7 +731,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/annapurna-mata-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/annapurna-mata-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-16"
     },
     {
       "slug": "annapurna-stotram",
@@ -769,7 +769,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/annapurna-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/annapurna-stotram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "aparadh-kshamapan-stotra",
@@ -803,7 +803,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/aparadh-kshamapan-stotra/",
       "pdfUrl": "https://aartibhajan.com/pdf/aparadh-kshamapan-stotra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-17"
     },
     {
       "slug": "apuliya-bala-apuliya-kari",
@@ -836,7 +836,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/apuliya-bala-apuliya-kari/",
       "pdfUrl": "https://aartibhajan.com/pdf/apuliya-bala-apuliya-kari.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "argala-stotram",
@@ -921,7 +921,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/ashta-lakshmi-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/ashta-lakshmi-stotram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-14"
     },
     {
       "slug": "ashtak-sangraha",
@@ -966,7 +966,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/ashtak-sangraha/",
       "pdfUrl": "https://aartibhajan.com/pdf/ashtak-sangraha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "atmaramachi-aarti",
@@ -1002,7 +1002,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/atmaramachi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/atmaramachi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "avatar-gokuli-aarti",
@@ -1036,7 +1036,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/avatar-gokuli-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/avatar-gokuli-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "baglamukhi-chalisa",
@@ -1071,7 +1071,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/baglamukhi-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/baglamukhi-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-13"
     },
     {
       "slug": "bajrang-baan",
@@ -1109,7 +1109,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/bajrang-baan/",
       "pdfUrl": "https://aartibhajan.com/pdf/bajrang-baan.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "bhagavad-gita-adhyay-15",
@@ -1153,7 +1153,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/bhagavad-gita-adhyay-15/",
       "pdfUrl": "https://aartibhajan.com/pdf/bhagavad-gita-adhyay-15.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "bhagavatachi-aarti",
@@ -1187,7 +1187,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/bhagavatachi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/bhagavatachi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "bhairav-aarti",
@@ -1230,7 +1230,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/bhairav-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/bhairav-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "bhairav-chalisa",
@@ -1267,7 +1267,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/bhairav-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/bhairav-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "bhaja-govindam",
@@ -1322,7 +1322,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-bhaja-govindam.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "bhimrupi-maharudra",
@@ -1359,7 +1359,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/bhimrupi-maharudra/",
       "pdfUrl": "https://aartibhajan.com/pdf/bhimrupi-maharudra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-08-23"
     },
     {
       "slug": "bhupalya-abhang",
@@ -1397,7 +1397,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/bhupalya-abhang/",
       "pdfUrl": "https://aartibhajan.com/pdf/bhupalya-abhang.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "bhuvansundarachi-aarti",
@@ -1427,7 +1427,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/bhuvansundarachi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/bhuvansundarachi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "bilvashtakam",
@@ -1481,7 +1481,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-bilvashtakam.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "brihaspati-dev-aarti",
@@ -1523,7 +1523,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/brihaspati-dev-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/brihaspati-dev-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-16"
     },
     {
       "slug": "budhvar-vrat-katha",
@@ -1561,7 +1561,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/budhvar-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/budhvar-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-20"
     },
     {
       "slug": "chandrashekhar-ashtakam",
@@ -1601,7 +1601,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/chandrashekhar-ashtakam/",
       "pdfUrl": "https://aartibhajan.com/pdf/chandrashekhar-ashtakam.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "dakshinamurthy-stotram",
@@ -1640,7 +1640,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/dakshinamurthy-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/dakshinamurthy-stotram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "daridraya-dahana-shiva-stotram",
@@ -1676,7 +1676,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/daridraya-dahana-shiva-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/daridraya-dahana-shiva-stotram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "dasbodhachi-aarti",
@@ -1709,7 +1709,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/dasbodhachi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/dasbodhachi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "dashavatar-aarti",
@@ -1743,7 +1743,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/dashavatar-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/dashavatar-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-17"
     },
     {
       "slug": "dashrath-shani-stotra",
@@ -1780,7 +1780,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/dashrath-shani-stotra/",
       "pdfUrl": "https://aartibhajan.com/pdf/dashrath-shani-stotra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "datta-aarti",
@@ -1811,7 +1811,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/datta-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/datta-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "datta-bavani",
@@ -1849,7 +1849,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/datta-bavani/",
       "pdfUrl": "https://aartibhajan.com/pdf/datta-bavani.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-16"
     },
     {
       "slug": "datta-mala-mantra",
@@ -1886,7 +1886,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/mantra/datta-mala-mantra/",
       "pdfUrl": "https://aartibhajan.com/pdf/datta-mala-mantra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-11"
     },
     {
       "slug": "dattatreya-108-names",
@@ -1926,7 +1926,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/dattatreya-108-names/",
       "pdfUrl": "https://aartibhajan.com/pdf/dattatreya-108-names.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "dattatreya-stotram",
@@ -1964,7 +1964,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/dattatreya-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/dattatreya-stotram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-11"
     },
     {
       "slug": "dattatreya-tav-sharanam",
@@ -2002,7 +2002,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/dattatreya-tav-sharanam/",
       "pdfUrl": "https://aartibhajan.com/pdf/dattatreya-tav-sharanam.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "dattatreya-vajra-kavach",
@@ -2039,7 +2039,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/dattatreya-vajra-kavach/",
       "pdfUrl": "https://aartibhajan.com/pdf/dattatreya-vajra-kavach.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-16"
     },
     {
       "slug": "dev-uthani-ekadashi-vrat-katha",
@@ -2077,7 +2077,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/dev-uthani-ekadashi-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/dev-uthani-ekadashi-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "devi-108-namavali",
@@ -2154,7 +2154,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/devi-atharvashirsha/",
       "pdfUrl": "https://aartibhajan.com/pdf/devi-atharvashirsha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "devi-kavach",
@@ -2245,7 +2245,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/devi-suktam/",
       "pdfUrl": "https://aartibhajan.com/pdf/devi-suktam.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "devi-sureshwari-ganga-prarthana",
@@ -2276,7 +2276,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/devi-sureshwari-ganga-prarthana/",
       "pdfUrl": "https://aartibhajan.com/pdf/devi-sureshwari-ganga-prarthana.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "devichi-pade",
@@ -2313,7 +2313,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/bhajan/devichi-pade/",
       "pdfUrl": "https://aartibhajan.com/pdf/devichi-pade.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-17"
     },
     {
       "slug": "dhanya-dhanya-ho-pradakshina",
@@ -2347,7 +2347,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/dhanya-dhanya-ho-pradakshina/",
       "pdfUrl": "https://aartibhajan.com/pdf/dhanya-dhanya-ho-pradakshina.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "dharila-pandharicha-chor",
@@ -2380,7 +2380,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/dharila-pandharicha-chor/",
       "pdfUrl": "https://aartibhajan.com/pdf/dharila-pandharicha-chor.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "dhuparati",
@@ -2415,7 +2415,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/dhuparati/",
       "pdfUrl": "https://aartibhajan.com/pdf/dhuparati.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "digambara-shripad-vallabh-aarti",
@@ -2452,7 +2452,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/digambara-shripad-vallabh-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/digambara-shripad-vallabh-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "diparati",
@@ -2487,7 +2487,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/diparati/",
       "pdfUrl": "https://aartibhajan.com/pdf/diparati.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "durga-108-names",
@@ -2525,7 +2525,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/durga-108-names/",
       "pdfUrl": "https://aartibhajan.com/pdf/durga-108-names.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-15"
     },
     {
       "slug": "durga-32-names",
@@ -2561,7 +2561,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/durga-32-names/",
       "pdfUrl": "https://aartibhajan.com/pdf/durga-32-names.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "durga-chalisa",
@@ -2592,7 +2592,7 @@
       "composer": "Devidas",
       "source": "Traditional Hindi chalisa (Devidas)",
       "verseCount": 41,
-      "wordCount": 387,
+      "wordCount": 386,
       "readMinutes": 5,
       "hasBhavarth": true,
       "hasEnglishMeaning": false,
@@ -2612,7 +2612,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-durga-chalisa.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-24"
     },
     {
       "slug": "durga-sahasranama",
@@ -2648,7 +2648,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/durga-sahasranama/",
       "pdfUrl": "https://aartibhajan.com/pdf/durga-sahasranama.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "durga-saptashloki",
@@ -2697,7 +2697,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-durga-saptashloki.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "durga-stuti",
@@ -2736,7 +2736,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/durga-stuti/",
       "pdfUrl": "https://aartibhajan.com/pdf/durga-stuti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-14"
     },
     {
       "slug": "durge-durghat-bhari",
@@ -2768,7 +2768,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/durge-durghat-bhari/",
       "pdfUrl": "https://aartibhajan.com/pdf/durge-durghat-bhari.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-12"
     },
     {
       "slug": "dwadash-jyotirlinga-stotram",
@@ -2806,7 +2806,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/dwadash-jyotirlinga-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/dwadash-jyotirlinga-stotram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "ekadashi-mata-ki-aarti",
@@ -2847,7 +2847,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/ekadashi-mata-ki-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/ekadashi-mata-ki-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-15"
     },
     {
       "slug": "gajanan-bavanni",
@@ -2884,7 +2884,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/gajanan-bavanni/",
       "pdfUrl": "https://aartibhajan.com/pdf/gajanan-bavanni.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-16"
     },
     {
       "slug": "gajanan-maharaj-aarti",
@@ -2921,7 +2921,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/gajanan-maharaj-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/gajanan-maharaj-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "gajendra-moksha",
@@ -2959,7 +2959,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/gajendra-moksha/",
       "pdfUrl": "https://aartibhajan.com/pdf/gajendra-moksha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "gananam-tva",
@@ -3032,7 +3032,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/ganesh-108-names/",
       "pdfUrl": "https://aartibhajan.com/pdf/ganesh-108-names.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "ganesh-chalisa",
@@ -3061,7 +3061,8 @@
         "Ganesh Chaturthi Chalisa",
         "गणेश चालीसा लिखित"
       ],
-      "source": "Traditional Hindi chalisa",
+      "composer": "Ramsundar Prabhudas",
+      "source": "Traditional Hindi chalisa (Ramsundar Prabhudas)",
       "wikidata": "https://www.wikidata.org/wiki/Q5520824",
       "verseCount": 40,
       "wordCount": 400,
@@ -3070,7 +3071,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/ganesh-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/ganesh-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-24"
     },
     {
       "slug": "ganesh-pancharatnam",
@@ -3112,7 +3113,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/ganesh-pancharatnam/",
       "pdfUrl": "https://aartibhajan.com/pdf/ganesh-pancharatnam.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "ganesh-sahasranama",
@@ -3150,7 +3151,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/ganesh-sahasranama/",
       "pdfUrl": "https://aartibhajan.com/pdf/ganesh-sahasranama.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "ganga-aarti",
@@ -3182,7 +3183,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/ganga-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/ganga-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "ganga-chalisa",
@@ -3221,7 +3222,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/ganga-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/ganga-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-20"
     },
     {
       "slug": "gangamaichi-aarti",
@@ -3254,7 +3255,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/gangamaichi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/gangamaichi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "ganpati-atharvashirsha",
@@ -3307,7 +3308,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-ganpati-atharvashirsha.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "gayatri-aarti",
@@ -3338,7 +3339,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/gayatri-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/gayatri-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "gayatri-chalisa",
@@ -3372,7 +3373,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/gayatri-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/gayatri-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "gayatri-mantra",
@@ -3415,7 +3416,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-gayatri-mantra.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-08-23"
     },
     {
       "slug": "gayatri-matechi-aarti",
@@ -3451,7 +3452,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/gayatri-matechi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/gayatri-matechi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "ghalin-lotangan",
@@ -3479,7 +3480,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/ghalin-lotangan/",
       "pdfUrl": "https://aartibhajan.com/pdf/ghalin-lotangan.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "ghorakashtoddharan-stotra",
@@ -3515,7 +3516,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/ghorakashtoddharan-stotra/",
       "pdfUrl": "https://aartibhajan.com/pdf/ghorakashtoddharan-stotra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-17"
     },
     {
       "slug": "gitechi-aarti",
@@ -3547,7 +3548,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/gitechi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/gitechi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "guru-ashtakam",
@@ -3588,7 +3589,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/guru-ashtakam/",
       "pdfUrl": "https://aartibhajan.com/pdf/guru-ashtakam.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-16"
     },
     {
       "slug": "guru-paduka-stotram",
@@ -3625,7 +3626,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/guru-paduka-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/guru-paduka-stotram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "guru-stotram",
@@ -3663,7 +3664,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/guru-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/guru-stotram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-19"
     },
     {
       "slug": "gurucharitra-adhyay-14",
@@ -3701,7 +3702,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/gurucharitra-adhyay-14/",
       "pdfUrl": "https://aartibhajan.com/pdf/gurucharitra-adhyay-14.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-11"
     },
     {
       "slug": "gurucharitra-adhyay-18",
@@ -3739,7 +3740,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/gurucharitra-adhyay-18/",
       "pdfUrl": "https://aartibhajan.com/pdf/gurucharitra-adhyay-18.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-11"
     },
     {
       "slug": "gurucharitra-adhyay-4",
@@ -3778,7 +3779,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/gurucharitra-adhyay-4/",
       "pdfUrl": "https://aartibhajan.com/pdf/gurucharitra-adhyay-4.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-11"
     },
     {
       "slug": "guruvar-vrat-katha",
@@ -3814,7 +3815,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/guruvar-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/guruvar-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "hanuman-108-names",
@@ -3852,7 +3853,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/hanuman-108-names/",
       "pdfUrl": "https://aartibhajan.com/pdf/hanuman-108-names.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "hanuman-bahuk",
@@ -3889,7 +3890,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/hanuman-bahuk/",
       "pdfUrl": "https://aartibhajan.com/pdf/hanuman-bahuk.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-13"
     },
     {
       "slug": "hanuman-chalisa",
@@ -3938,7 +3939,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-hanuman-chalisa.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-31"
     },
     {
       "slug": "hare-krishna-maha-mantra",
@@ -3968,7 +3969,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/hare-krishna-maha-mantra/",
       "pdfUrl": "https://aartibhajan.com/pdf/hare-krishna-maha-mantra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-08-23"
     },
     {
       "slug": "hari-chala-mandira",
@@ -4002,7 +4003,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/hari-chala-mandira/",
       "pdfUrl": "https://aartibhajan.com/pdf/hari-chala-mandira.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "haripath",
@@ -4047,7 +4048,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/haripath/",
       "pdfUrl": "https://aartibhajan.com/pdf/haripath.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "hayagriva-stotram",
@@ -4083,7 +4084,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/hayagriva-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/hayagriva-stotram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "indukoti-stotra",
@@ -4127,7 +4128,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/indukoti-stotra/",
       "pdfUrl": "https://aartibhajan.com/pdf/indukoti-stotra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "jai-ambe-gauri",
@@ -4161,7 +4162,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/jai-ambe-gauri/",
       "pdfUrl": "https://aartibhajan.com/pdf/jai-ambe-gauri.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "jai-dev-shri-mangesha",
@@ -4197,7 +4198,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/jai-dev-shri-mangesha/",
       "pdfUrl": "https://aartibhajan.com/pdf/jai-dev-shri-mangesha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "jai-dev-vakratunda",
@@ -4230,7 +4231,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/jai-dev-vakratunda/",
       "pdfUrl": "https://aartibhajan.com/pdf/jai-dev-vakratunda.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "jai-devi-ambabai",
@@ -4261,7 +4262,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/jai-devi-ambabai/",
       "pdfUrl": "https://aartibhajan.com/pdf/jai-devi-ambabai.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "jai-ganesh-deva",
@@ -4292,7 +4293,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/jai-ganesh-deva/",
       "pdfUrl": "https://aartibhajan.com/pdf/jai-ganesh-deva.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-18"
     },
     {
       "slug": "jai-jai-bhavani-manaramani",
@@ -4325,7 +4326,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/jai-jai-bhavani-manaramani/",
       "pdfUrl": "https://aartibhajan.com/pdf/jai-jai-bhavani-manaramani.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "jai-jai-jagdamb-tripursundari",
@@ -4355,7 +4356,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/jai-jai-jagdamb-tripursundari/",
       "pdfUrl": "https://aartibhajan.com/pdf/jai-jai-jagdamb-tripursundari.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "jai-jai-jagdambe-shri-ambe",
@@ -4388,7 +4389,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/jai-jai-jagdambe-shri-ambe/",
       "pdfUrl": "https://aartibhajan.com/pdf/jai-jai-jagdambe-shri-ambe.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "jai-jai-nadipati-priyatanaye",
@@ -4421,7 +4422,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/jai-jai-nadipati-priyatanaye/",
       "pdfUrl": "https://aartibhajan.com/pdf/jai-jai-nadipati-priyatanaye.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-17"
     },
     {
       "slug": "jai-jai-renuke-shrimate",
@@ -4453,7 +4454,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/jai-jai-renuke-shrimate/",
       "pdfUrl": "https://aartibhajan.com/pdf/jai-jai-renuke-shrimate.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "jai-jai-tryambakraj",
@@ -4488,7 +4489,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/jai-jai-tryambakraj/",
       "pdfUrl": "https://aartibhajan.com/pdf/jai-jai-tryambakraj.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "jai-raghuvar-isha",
@@ -4521,7 +4522,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/jai-raghuvar-isha/",
       "pdfUrl": "https://aartibhajan.com/pdf/jai-raghuvar-isha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "jaya-ekadashi-vrat-katha",
@@ -4555,7 +4556,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/jaya-ekadashi-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/jaya-ekadashi-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-15"
     },
     {
       "slug": "kakad-aarti-ramdas",
@@ -4589,7 +4590,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/kakad-aarti-ramdas/",
       "pdfUrl": "https://aartibhajan.com/pdf/kakad-aarti-ramdas.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "kakad-aarti",
@@ -4622,7 +4623,10 @@
         "भक्तीचिया पोटी बोध काकडा ज्योती",
         "उठा सकळ जन उठिले नारायण",
         "वारकरी भजनी मालिका",
-        "विठ्ठलाचे अभंग"
+        "विठ्ठलाचे अभंग",
+        "काकडा भजन मालिका",
+        "काकडा भजन मालिका PDF",
+        "Kakda Bhajan Malika"
       ],
       "source": "Varkari Kakad Aarti tradition",
       "verseCount": 55,
@@ -4632,7 +4636,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/kakad-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/kakad-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-21"
     },
     {
       "slug": "kalabhairava-ashtakam",
@@ -4687,7 +4691,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-kalabhairava-ashtakam.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "kali-chalisa",
@@ -4726,7 +4730,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/kali-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/kali-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "kalikechi-aarti",
@@ -4758,7 +4762,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/kalikechi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/kalikechi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "kanakadhara-stotram",
@@ -4812,7 +4816,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-kanakadhara-stotram.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-12"
     },
     {
       "slug": "kanthi-dharila-krishnamani",
@@ -4847,7 +4851,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/kanthi-dharila-krishnamani/",
       "pdfUrl": "https://aartibhajan.com/pdf/kanthi-dharila-krishnamani.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "kaparachi-jyot",
@@ -4911,7 +4915,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/kapol-jharati/",
       "pdfUrl": "https://aartibhajan.com/pdf/kapol-jharati.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "karpur-gauram",
@@ -4939,7 +4943,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/shloka/karpur-gauram/",
       "pdfUrl": "https://aartibhajan.com/pdf/karpur-gauram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-12"
     },
     {
       "slug": "karpurarati",
@@ -4971,7 +4975,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/karpurarati/",
       "pdfUrl": "https://aartibhajan.com/pdf/karpurarati.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "karunashtake",
@@ -5011,7 +5015,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/karunashtake/",
       "pdfUrl": "https://aartibhajan.com/pdf/karunashtake.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "karunatripadi",
@@ -5042,7 +5046,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/karunatripadi/",
       "pdfUrl": "https://aartibhajan.com/pdf/karunatripadi.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-21"
     },
     {
       "slug": "kashi-vishwanathashtakam",
@@ -5080,7 +5084,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/kashi-vishwanathashtakam/",
       "pdfUrl": "https://aartibhajan.com/pdf/kashi-vishwanathashtakam.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "kay-karu-ge-may",
@@ -5111,7 +5115,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/kay-karu-ge-may/",
       "pdfUrl": "https://aartibhajan.com/pdf/kay-karu-ge-may.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "kaya-hi-pandhari",
@@ -5145,7 +5149,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/kaya-hi-pandhari/",
       "pdfUrl": "https://aartibhajan.com/pdf/kaya-hi-pandhari.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "khadgamala-stotram",
@@ -5185,7 +5189,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/khadgamala-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/khadgamala-stotram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-16"
     },
     {
       "slug": "khandoba-aarti",
@@ -5217,7 +5221,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/khandoba-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/khandoba-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-20"
     },
     {
       "slug": "khatu-shyam-chalisa",
@@ -5255,7 +5259,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/khatu-shyam-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/khatu-shyam-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-14"
     },
     {
       "slug": "kilak-stotram",
@@ -5322,7 +5326,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/kotyavadhi-aparadh/",
       "pdfUrl": "https://aartibhajan.com/pdf/kotyavadhi-aparadh.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "krishna-chalisa",
@@ -5359,7 +5363,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/krishna-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/krishna-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "krishnashtakam",
@@ -5396,7 +5400,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/krishnashtakam/",
       "pdfUrl": "https://aartibhajan.com/pdf/krishnashtakam.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "lakshmi-108-names",
@@ -5439,7 +5443,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/lakshmi-108-names/",
       "pdfUrl": "https://aartibhajan.com/pdf/lakshmi-108-names.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-18"
     },
     {
       "slug": "lakshmi-aarti-marathi",
@@ -5477,7 +5481,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/lakshmi-aarti-marathi/",
       "pdfUrl": "https://aartibhajan.com/pdf/lakshmi-aarti-marathi.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "lakshmi-chalisa",
@@ -5518,7 +5522,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/lakshmi-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/lakshmi-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "lakshmi-sahasranama",
@@ -5556,7 +5560,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/lakshmi-sahasranama/",
       "pdfUrl": "https://aartibhajan.com/pdf/lakshmi-sahasranama.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "lalita-sahasranama",
@@ -5612,7 +5616,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-lalita-sahasranama.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-14"
     },
     {
       "slug": "lavthavti-vikrala",
@@ -5651,7 +5655,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/lavthavti-vikrala/",
       "pdfUrl": "https://aartibhajan.com/pdf/lavthavti-vikrala.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "lingashtakam",
@@ -5732,7 +5736,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/lolo-lagla-ambecha/",
       "pdfUrl": "https://aartibhajan.com/pdf/lolo-lagla-ambecha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-16"
     },
     {
       "slug": "madangopala-aarti",
@@ -5768,7 +5772,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/madangopala-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/madangopala-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "madhurashtakam",
@@ -5805,7 +5809,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/madhurashtakam/",
       "pdfUrl": "https://aartibhajan.com/pdf/madhurashtakam.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "mahakal-stotram",
@@ -5844,7 +5848,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/mahakal-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/mahakal-stotram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-20"
     },
     {
       "slug": "mahalakshmi-aarti",
@@ -5881,7 +5885,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/mahalakshmi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/mahalakshmi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-18"
     },
     {
       "slug": "mahalakshmi-ashtakam",
@@ -5918,7 +5922,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/mahalakshmi-ashtakam/",
       "pdfUrl": "https://aartibhajan.com/pdf/mahalakshmi-ashtakam.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-12"
     },
     {
       "slug": "mahalakshmi-stuti",
@@ -5961,7 +5965,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/mahalakshmi-stuti/",
       "pdfUrl": "https://aartibhajan.com/pdf/mahalakshmi-stuti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "mahamrityunjaya-mantra",
@@ -6004,7 +6008,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-mahamrityunjaya-mantra.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-18"
     },
     {
       "slug": "mahashivratri-vrat-katha",
@@ -6043,7 +6047,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/mahashivratri-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/mahashivratri-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "mahishasura-mardini-stotram",
@@ -6128,7 +6132,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/mahur-gadavari/",
       "pdfUrl": "https://aartibhajan.com/pdf/mahur-gadavari.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "majhe-maher-pandhari",
@@ -6162,7 +6166,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/majhe-maher-pandhari/",
       "pdfUrl": "https://aartibhajan.com/pdf/majhe-maher-pandhari.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "manache-shlok",
@@ -6204,7 +6208,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/manache-shlok/",
       "pdfUrl": "https://aartibhajan.com/pdf/manache-shlok.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-14"
     },
     {
       "slug": "manas-puja",
@@ -6239,7 +6243,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/bhajan/manas-puja/",
       "pdfUrl": "https://aartibhajan.com/pdf/manas-puja.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-08-23"
     },
     {
       "slug": "mangalashtak",
@@ -6276,7 +6280,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/mangalashtak/",
       "pdfUrl": "https://aartibhajan.com/pdf/mangalashtak.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-17"
     },
     {
       "slug": "mangalvar-vrat-katha",
@@ -6311,7 +6315,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/mangalvar-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/mangalvar-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "manobodhachi-aarti",
@@ -6343,7 +6347,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/manobodhachi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/manobodhachi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "mantra-pushpanjali",
@@ -6370,7 +6374,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/mantra-pushpanjali/",
       "pdfUrl": "https://aartibhajan.com/pdf/mantra-pushpanjali.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-17"
     },
     {
       "slug": "margashirsha-guruvar-vrat-katha",
@@ -6418,7 +6422,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/margashirsha-guruvar-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/margashirsha-guruvar-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "margashirsha-puja-mantra",
@@ -6464,7 +6468,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/margashirsha-puja-mantra/",
       "pdfUrl": "https://aartibhajan.com/pdf/margashirsha-puja-mantra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "mate-tujhe-dhyan",
@@ -6495,7 +6499,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/mate-tujhe-dhyan/",
       "pdfUrl": "https://aartibhajan.com/pdf/mate-tujhe-dhyan.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "mogra-phulala",
@@ -6530,7 +6534,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/mogra-phulala/",
       "pdfUrl": "https://aartibhajan.com/pdf/mogra-phulala.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-21"
     },
     {
       "slug": "mokshada-ekadashi-vrat-katha",
@@ -6565,7 +6569,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/mokshada-ekadashi-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/mokshada-ekadashi-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "naivedya-aarti",
@@ -6597,7 +6601,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/naivedya-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/naivedya-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "namdevanchi-aarti",
@@ -6631,7 +6635,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/namdevanchi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/namdevanchi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "nana-parimal",
@@ -6664,7 +6668,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/nana-parimal/",
       "pdfUrl": "https://aartibhajan.com/pdf/nana-parimal.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "narasimha-karavalamba-stotram",
@@ -6704,7 +6708,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/narasimha-karavalamba-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/narasimha-karavalamba-stotram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-20"
     },
     {
       "slug": "narayan-kavach",
@@ -6739,7 +6743,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/narayan-kavach/",
       "pdfUrl": "https://aartibhajan.com/pdf/narayan-kavach.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-13"
     },
     {
       "slug": "navagraha-beej-mantra",
@@ -6784,7 +6788,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/navagraha-beej-mantra/",
       "pdfUrl": "https://aartibhajan.com/pdf/navagraha-beej-mantra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-16"
     },
     {
       "slug": "navagraha-stotram",
@@ -6834,7 +6838,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-navagraha-stotram.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "naval-hotahe-aarti",
@@ -6870,7 +6874,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/naval-hotahe-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/naval-hotahe-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "nijbodha-rama-aarti",
@@ -6906,7 +6910,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/nijbodha-rama-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/nijbodha-rama-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "niranjan-aarti",
@@ -6942,7 +6946,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/niranjan-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/niranjan-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "niranjan-valite",
@@ -6975,7 +6979,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/niranjan-valite/",
       "pdfUrl": "https://aartibhajan.com/pdf/niranjan-valite.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "nirop-aarti",
@@ -7009,7 +7013,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/nirop-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/nirop-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "nirvana-shatakam",
@@ -7049,7 +7053,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/nirvana-shatakam/",
       "pdfUrl": "https://aartibhajan.com/pdf/nirvana-shatakam.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "nrusinha-saraswati-prarthana",
@@ -7077,7 +7081,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/nrusinha-saraswati-prarthana/",
       "pdfUrl": "https://aartibhajan.com/pdf/nrusinha-saraswati-prarthana.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-21"
     },
     {
       "slug": "om-chanting",
@@ -7104,7 +7108,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/om-chanting/",
       "pdfUrl": "https://aartibhajan.com/pdf/om-chanting.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-08-23"
     },
     {
       "slug": "om-jai-jagdish-hare",
@@ -7137,7 +7141,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/om-jai-jagdish-hare/",
       "pdfUrl": "https://aartibhajan.com/pdf/om-jai-jagdish-hare.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-31"
     },
     {
       "slug": "om-jai-lakshmi-mata",
@@ -7180,7 +7184,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/om-jai-lakshmi-mata/",
       "pdfUrl": "https://aartibhajan.com/pdf/om-jai-lakshmi-mata.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-18"
     },
     {
       "slug": "om-jai-shiv-omkara",
@@ -7211,7 +7215,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/om-jai-shiv-omkara/",
       "pdfUrl": "https://aartibhajan.com/pdf/om-jai-shiv-omkara.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-18"
     },
     {
       "slug": "om-namah-shivaya",
@@ -7282,7 +7286,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/ovala-ovala-swami-raya/",
       "pdfUrl": "https://aartibhajan.com/pdf/ovala-ovala-swami-raya.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "ovala-ovala",
@@ -7312,7 +7316,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/ovala-ovala/",
       "pdfUrl": "https://aartibhajan.com/pdf/ovala-ovala.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "ovalu-aarti-bhavani",
@@ -7382,7 +7386,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/ovalu-ge-maye/",
       "pdfUrl": "https://aartibhajan.com/pdf/ovalu-ge-maye.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "panchayatan-aarti",
@@ -7414,7 +7418,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/panchayatan-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/panchayatan-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "pandurangashtakam",
@@ -7464,7 +7468,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-pandurangashtakam.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "parshuram-aarti",
@@ -7499,7 +7503,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/parshuram-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/parshuram-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "parvati-chalisa",
@@ -7538,7 +7542,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/parvati-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/parvati-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-14"
     },
     {
       "slug": "pasaydan",
@@ -7574,7 +7578,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/pasaydan/",
       "pdfUrl": "https://aartibhajan.com/pdf/pasaydan.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-08-23"
     },
     {
       "slug": "phalale-bhagya-majhe",
@@ -7608,7 +7612,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/phalale-bhagya-majhe/",
       "pdfUrl": "https://aartibhajan.com/pdf/phalale-bhagya-majhe.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "pitha-mithacha-jogwa",
@@ -7639,7 +7643,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/pitha-mithacha-jogwa/",
       "pdfUrl": "https://aartibhajan.com/pdf/pitha-mithacha-jogwa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "pradosh-vrat-katha",
@@ -7676,7 +7680,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/pradosh-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/pradosh-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "prarambhi-vinati",
@@ -7711,7 +7715,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/shloka/prarambhi-vinati/",
       "pdfUrl": "https://aartibhajan.com/pdf/prarambhi-vinati.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "purusha-suktam",
@@ -7750,7 +7754,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/purusha-suktam/",
       "pdfUrl": "https://aartibhajan.com/pdf/purusha-suktam.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-14"
     },
     {
       "slug": "putrada-ekadashi-vrat-katha",
@@ -7788,7 +7792,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/putrada-ekadashi-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/putrada-ekadashi-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "radha-chalisa",
@@ -7823,7 +7827,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/radha-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/radha-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-14"
     },
     {
       "slug": "raghupati-raghav-raja-ram",
@@ -7851,7 +7855,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/raghupati-raghav-raja-ram/",
       "pdfUrl": "https://aartibhajan.com/pdf/raghupati-raghav-raja-ram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-08-23"
     },
     {
       "slug": "rajas-sukumar",
@@ -7886,7 +7890,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/rajas-sukumar/",
       "pdfUrl": "https://aartibhajan.com/pdf/rajas-sukumar.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-21"
     },
     {
       "slug": "ram-chalisa",
@@ -7921,7 +7925,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/ram-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/ram-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "ram-raksha-stotra",
@@ -7975,7 +7979,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-ram-raksha-stotra.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "ramdasanchi-aarti",
@@ -8008,7 +8012,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/ramdasanchi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/ramdasanchi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "ravivar-vrat-katha",
@@ -8044,7 +8048,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/ravivar-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/ravivar-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "renuka-aarti",
@@ -8079,7 +8083,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/renuka-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/renuka-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "renuka-ashtak",
@@ -8112,7 +8116,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/renuka-ashtak/",
       "pdfUrl": "https://aartibhajan.com/pdf/renuka-ashtak.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-24"
     },
     {
       "slug": "rudrashtakam",
@@ -8200,7 +8204,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/rup-pahata-lochani/",
       "pdfUrl": "https://aartibhajan.com/pdf/rup-pahata-lochani.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-21"
     },
     {
       "slug": "sada-sarvada-yog",
@@ -8243,7 +8247,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/shloka/sada-sarvada-yog/",
       "pdfUrl": "https://aartibhajan.com/pdf/sada-sarvada-yog.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "sagun-he-aarti",
@@ -8276,7 +8280,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/sagun-he-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/sagun-he-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "sakat-chauth-vrat-katha",
@@ -8314,7 +8318,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/sakat-chauth-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/sakat-chauth-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "sankashti-chaturthi-vrat-katha",
@@ -8349,7 +8353,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/sankashti-chaturthi-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/sankashti-chaturthi-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "sankat-mochan-hanuman-ashtak",
@@ -8385,7 +8389,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/sankat-mochan-hanuman-ashtak/",
       "pdfUrl": "https://aartibhajan.com/pdf/sankat-mochan-hanuman-ashtak.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-24"
     },
     {
       "slug": "sankatnashan-ganesh-stotra",
@@ -8472,7 +8476,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/santjananchi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/santjananchi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "santoshi-mata-vrat-katha",
@@ -8508,7 +8512,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/santoshi-mata-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/santoshi-mata-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "saphala-ekadashi-vrat-katha",
@@ -8541,7 +8545,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/saphala-ekadashi-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/saphala-ekadashi-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "saptashringi-aarti",
@@ -8574,7 +8578,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/saptashringi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/saptashringi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "saraswati-108-names",
@@ -8614,7 +8618,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/saraswati-108-names/",
       "pdfUrl": "https://aartibhajan.com/pdf/saraswati-108-names.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "saraswati-chalisa",
@@ -8650,7 +8654,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/saraswati-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/saraswati-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "saraswati-mantra",
@@ -8686,7 +8690,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/saraswati-mantra/",
       "pdfUrl": "https://aartibhajan.com/pdf/saraswati-mantra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-15"
     },
     {
       "slug": "saraswati-mata-aarti",
@@ -8727,7 +8731,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/saraswati-mata-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/saraswati-mata-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "saraswati-vandana",
@@ -8763,7 +8767,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/shloka/saraswati-vandana/",
       "pdfUrl": "https://aartibhajan.com/pdf/saraswati-vandana.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "satrane-uddane",
@@ -8800,7 +8804,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/satrane-uddane/",
       "pdfUrl": "https://aartibhajan.com/pdf/satrane-uddane.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "satyanarayan-aarti",
@@ -8833,7 +8837,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/satyanarayan-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/satyanarayan-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "satyanarayan-katha-marathi",
@@ -8871,7 +8875,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/satyanarayan-katha-marathi/",
       "pdfUrl": "https://aartibhajan.com/pdf/satyanarayan-katha-marathi.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "satyanarayan-vrat-katha",
@@ -8909,7 +8913,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/satyanarayan-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/satyanarayan-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "shakambhari-chalisa",
@@ -8947,7 +8951,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/shakambhari-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/shakambhari-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-16"
     },
     {
       "slug": "shakambhari-mata-aarti",
@@ -8986,7 +8990,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/shakambhari-mata-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/shakambhari-mata-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-15"
     },
     {
       "slug": "shani-chalisa",
@@ -9015,16 +9019,16 @@
         "Shanivar Chalisa",
         "शनि चालीसा लिखित"
       ],
-      "composer": "Ram Sundar Das",
-      "source": "Traditional Hindi chalisa (Ram Sundar Das)",
-      "verseCount": 42,
-      "wordCount": 418,
+      "composer": "Ramsundar Prabhudas",
+      "source": "Traditional Hindi chalisa (Ramsundar Prabhudas)",
+      "verseCount": 43,
+      "wordCount": 432,
       "readMinutes": 6,
       "hasBhavarth": true,
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/shani-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/shani-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-24"
     },
     {
       "slug": "shani-dev-aarti",
@@ -9059,7 +9063,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/shani-dev-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/shani-dev-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "shani-dev-mantra",
@@ -9102,7 +9106,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/shani-dev-mantra/",
       "pdfUrl": "https://aartibhajan.com/pdf/shani-dev-mantra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-16"
     },
     {
       "slug": "shanidevachi-aarti",
@@ -9139,7 +9143,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/shanidevachi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/shanidevachi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "shanivar-vrat-katha",
@@ -9175,7 +9179,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/shanivar-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/shanivar-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "shantakaram",
@@ -9213,7 +9217,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/shloka/shantakaram/",
       "pdfUrl": "https://aartibhajan.com/pdf/shantakaram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "shanti-mantra",
@@ -9241,7 +9245,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/shanti-mantra/",
       "pdfUrl": "https://aartibhajan.com/pdf/shanti-mantra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-08-23"
     },
     {
       "slug": "shattila-ekadashi-vrat-katha",
@@ -9276,7 +9280,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/shattila-ekadashi-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/shattila-ekadashi-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "shendur-lal-chadhayo",
@@ -9349,7 +9353,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/shiv-ashtakam/",
       "pdfUrl": "https://aartibhajan.com/pdf/shiv-ashtakam.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-15"
     },
     {
       "slug": "shiv-chalisa",
@@ -9443,7 +9447,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/shiv-mahimna-stotra/",
       "pdfUrl": "https://aartibhajan.com/pdf/shiv-mahimna-stotra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "shiv-panchakshar-stotra",
@@ -9535,7 +9539,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/shiv-raksha-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/shiv-raksha-stotram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "shiv-tandav-stotram",
@@ -9588,7 +9592,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-shiv-tandav-stotram.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-24"
     },
     {
       "slug": "shiva-108-names",
@@ -9628,7 +9632,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/shiva-108-names/",
       "pdfUrl": "https://aartibhajan.com/pdf/shiva-108-names.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "shiva-manasa-puja",
@@ -9682,7 +9686,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-shiva-manasa-puja.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "shiva-sahasranama",
@@ -9721,7 +9725,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/shiva-sahasranama/",
       "pdfUrl": "https://aartibhajan.com/pdf/shiva-sahasranama.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-17"
     },
     {
       "slug": "shivlilamrut-adhyay-11",
@@ -9758,7 +9762,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/shivlilamrut-adhyay-11/",
       "pdfUrl": "https://aartibhajan.com/pdf/shivlilamrut-adhyay-11.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-11"
     },
     {
       "slug": "shri-hari-stotram",
@@ -9796,7 +9800,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/shri-hari-stotram/",
       "pdfUrl": "https://aartibhajan.com/pdf/shri-hari-stotram.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-20"
     },
     {
       "slug": "shri-ramchandra-kripalu",
@@ -9889,7 +9893,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-shri-suktam.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "shrimat-sadguru-swami",
@@ -9922,7 +9926,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/shrimat-sadguru-swami/",
       "pdfUrl": "https://aartibhajan.com/pdf/shrimat-sadguru-swami.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "shriram-jayram-aarti",
@@ -9955,7 +9959,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/shriram-jayram-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/shriram-jayram-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "shubham-karoti",
@@ -9991,7 +9995,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/shloka/shubham-karoti/",
       "pdfUrl": "https://aartibhajan.com/pdf/shubham-karoti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "siddha-kunjika-stotram",
@@ -10079,7 +10083,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/siddha-mangal-stotra/",
       "pdfUrl": "https://aartibhajan.com/pdf/siddha-mangal-stotra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-15"
     },
     {
       "slug": "solah-somvar-vrat-katha",
@@ -10114,7 +10118,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/solah-somvar-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/solah-somvar-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "sonyachya-pavlane",
@@ -10146,7 +10150,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/sonyachya-pavlane/",
       "pdfUrl": "https://aartibhajan.com/pdf/sonyachya-pavlane.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "sukhasadane-amba-aarti",
@@ -10182,7 +10186,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/sukhasadane-amba-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/sukhasadane-amba-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "sukhkarta-dukhharta",
@@ -10216,7 +10220,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/sukhkarta-dukhharta/",
       "pdfUrl": "https://aartibhajan.com/pdf/sukhkarta-dukhharta.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-21"
     },
     {
       "slug": "sundar-te-dhyan",
@@ -10252,7 +10256,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/sundar-te-dhyan/",
       "pdfUrl": "https://aartibhajan.com/pdf/sundar-te-dhyan.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "sundarkand",
@@ -10291,7 +10295,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/sundarkand/",
       "pdfUrl": "https://aartibhajan.com/pdf/sundarkand.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-15"
     },
     {
       "slug": "surya-108-names",
@@ -10331,7 +10335,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/surya-108-names/",
       "pdfUrl": "https://aartibhajan.com/pdf/surya-108-names.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-19"
     },
     {
       "slug": "surya-ashtakam",
@@ -10380,7 +10384,7 @@
           "pdfUrl": "https://aartibhajan.com/pdf/kn-surya-ashtakam.pdf"
         }
       ],
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "surya-chalisa",
@@ -10418,7 +10422,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/surya-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/surya-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "surya-dev-aarti",
@@ -10458,7 +10462,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/surya-dev-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/surya-dev-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "surya-dev-mantra",
@@ -10502,7 +10506,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/surya-dev-mantra/",
       "pdfUrl": "https://aartibhajan.com/pdf/surya-dev-mantra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-16"
     },
     {
       "slug": "surya-kavach",
@@ -10540,7 +10544,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/surya-kavach/",
       "pdfUrl": "https://aartibhajan.com/pdf/surya-kavach.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-18"
     },
     {
       "slug": "surya-namaskar-mantra",
@@ -10577,7 +10581,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/mantra/surya-namaskar-mantra/",
       "pdfUrl": "https://aartibhajan.com/pdf/surya-namaskar-mantra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-12"
     },
     {
       "slug": "swami-samarth-aarti",
@@ -10611,7 +10615,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/swami-samarth-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/swami-samarth-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "swami-samarth-tarak-mantra",
@@ -10646,7 +10650,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/mantra/swami-samarth-tarak-mantra/",
       "pdfUrl": "https://aartibhajan.com/pdf/swami-samarth-tarak-mantra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "tirth-vitthal-kshetra-vitthal",
@@ -10681,7 +10685,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/tirth-vitthal-kshetra-vitthal/",
       "pdfUrl": "https://aartibhajan.com/pdf/tirth-vitthal-kshetra-vitthal.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-21"
     },
     {
       "slug": "tukaya-datara-aarti",
@@ -10713,7 +10717,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/tukaya-datara-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/tukaya-datara-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-23"
     },
     {
       "slug": "tuljabhavani-aarti",
@@ -10747,7 +10751,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/tuljabhavani-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/tuljabhavani-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "tulsi-aarti",
@@ -10782,7 +10786,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/tulsi-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/tulsi-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "tulsi-chalisa",
@@ -10819,7 +10823,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/tulsi-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/tulsi-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-15"
     },
     {
       "slug": "tulsi-namashtak",
@@ -10856,7 +10860,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/tulsi-namashtak/",
       "pdfUrl": "https://aartibhajan.com/pdf/tulsi-namashtak.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "tulsi-vivah-katha",
@@ -10894,7 +10898,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/tulsi-vivah-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/tulsi-vivah-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "udo-bola-udo",
@@ -10937,7 +10941,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/udo-bola-udo/",
       "pdfUrl": "https://aartibhajan.com/pdf/udo-bola-udo.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "udo-udo-ga-jagdambe-mate",
@@ -10967,7 +10971,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/udo-udo-ga-jagdambe-mate/",
       "pdfUrl": "https://aartibhajan.com/pdf/udo-udo-ga-jagdambe-mate.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-13"
     },
     {
       "slug": "vaibhav-lakshmi-vrat-katha",
@@ -11007,7 +11011,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/katha/vaibhav-lakshmi-vrat-katha/",
       "pdfUrl": "https://aartibhajan.com/pdf/vaibhav-lakshmi-vrat-katha.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-19"
     },
     {
       "slug": "vakratunda-mahakaya",
@@ -11045,7 +11049,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/shloka/vakratunda-mahakaya/",
       "pdfUrl": "https://aartibhajan.com/pdf/vakratunda-mahakaya.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "vasudevanand-saraswati-stotra",
@@ -11080,7 +11084,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/vasudevanand-saraswati-stotra/",
       "pdfUrl": "https://aartibhajan.com/pdf/vasudevanand-saraswati-stotra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-17"
     },
     {
       "slug": "venkatesh-aarti",
@@ -11113,7 +11117,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/venkatesh-aarti/",
       "pdfUrl": "https://aartibhajan.com/pdf/venkatesh-aarti.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-20"
     },
     {
       "slug": "venkatesh-stotra",
@@ -11154,7 +11158,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/stotra/venkatesh-stotra/",
       "pdfUrl": "https://aartibhajan.com/pdf/venkatesh-stotra.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-20"
     },
     {
       "slug": "venkatesha-stotram",
@@ -11244,7 +11248,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/stotra/venkatesho-vasudevah/",
       "pdfUrl": "https://aartibhajan.com/pdf/venkatesho-vasudevah.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-21"
     },
     {
       "slug": "vipul-dayaghan",
@@ -11277,7 +11281,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/vipul-dayaghan/",
       "pdfUrl": "https://aartibhajan.com/pdf/vipul-dayaghan.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-17"
     },
     {
       "slug": "vishnu-108-names",
@@ -11317,7 +11321,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/mantra/vishnu-108-names/",
       "pdfUrl": "https://aartibhajan.com/pdf/vishnu-108-names.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-12-18"
     },
     {
       "slug": "vishnu-chalisa",
@@ -11353,7 +11357,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/chalisa/vishnu-chalisa/",
       "pdfUrl": "https://aartibhajan.com/pdf/vishnu-chalisa.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-30"
     },
     {
       "slug": "vishnu-sahasranama",
@@ -11445,7 +11449,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/vithu-maza-lekurvala/",
       "pdfUrl": "https://aartibhajan.com/pdf/vithu-maza-lekurvala.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-21"
     },
     {
       "slug": "yega-yega-vithabai",
@@ -11479,7 +11483,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/bhajan/yega-yega-vithabai/",
       "pdfUrl": "https://aartibhajan.com/pdf/yega-yega-vithabai.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-22"
     },
     {
       "slug": "yei-ho-vitthale",
@@ -11515,7 +11519,7 @@
       "hasEnglishMeaning": true,
       "url": "https://aartibhajan.com/aarti/yei-ho-vitthale/",
       "pdfUrl": "https://aartibhajan.com/pdf/yei-ho-vitthale.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-11-01"
     },
     {
       "slug": "yuge-atthavis",
@@ -11552,7 +11556,7 @@
       "hasEnglishMeaning": false,
       "url": "https://aartibhajan.com/aarti/yuge-atthavis/",
       "pdfUrl": "https://aartibhajan.com/pdf/yuge-atthavis.pdf",
-      "lastmod": "2026-12-22"
+      "lastmod": "2026-10-12"
     }
   ],
   "pothis": [

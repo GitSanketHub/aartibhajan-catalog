@@ -31,7 +31,7 @@ An open, structured metadata index of **307 complete Hindu devotional texts** (a
 - **Live canonical catalog:** https://aartibhajan.com/catalog.json
 - **Live 2027 festival calendar (.ics):** https://aartibhajan.com/calendar/aartibhajan-2027.ics
 - **Editorial verification standard:** https://aartibhajan.com/about/#editorial
-- **Release:** v6.2.5 (generated 2026-12-22)
+- **Release:** v6.2.8 (generated 2026-12-24)
 - **License:** [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) (attribution to AartiBhajan.com)
 
 > **Metadata only:** This repository contains structured catalog metadata, verse counts, scriptural provenance, verified Wikidata links, and canonical/PDF URLs. Complete distraction-free texts, Roman transliterations, meanings, and printable A4 PDFs are served live at [aartibhajan.com](https://aartibhajan.com/).

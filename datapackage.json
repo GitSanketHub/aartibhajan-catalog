@@ -3,7 +3,7 @@
   "name": "aartibhajan-hindu-devotional-catalog",
   "title": "AartiBhajan — Open Catalog of Hindu Devotional Texts & 2027 Vrat Calendar",
   "description": "Structured metadata index of complete Hindu devotional texts (aartis, bhajans, mantras, chalisas, stotras, shlokas and kathas) in Marathi, Hindi, Sanskrit, Telugu and Kannada — with verified Wikidata entity links, verse counts, scriptural provenance, canonical URLs, printable PDF links, and a Drik Panchang (Pune) 2027 festival/vrat iCalendar.",
-  "version": "6.2.5",
+  "version": "6.2.8",
   "homepage": "https://aartibhajan.com/",
   "licenses": [
     {
